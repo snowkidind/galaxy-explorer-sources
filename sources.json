@@ -1,6 +1,6 @@
 {
   "site": "https://galaxy.snowsignals.io",
-  "dataVersion": "phase1-539007cc",
+  "dataVersion": "phase1-94cb480e",
   "sources": [
     {
       "id": "reid-2019",
@@ -570,7 +570,7 @@
       "version": "v1.0.0, data version 2026-12-01",
       "url": "https://zenodo.org/records/25747101",
       "downloadDate": "2026-12-29",
-      "fingerprint": "a0edb8329c5c97ac8afc4f43de1fc4bd5e7cecdd583772ff5bfbec0a816dd423",
+      "fingerprint": "653162cf8ba92407714ef433657aadd971798f0560bbcfd73d13cec66efd6364",
       "license": "Creative Commons Attribution 4.0 for the compiled catalog data, as its LICENSE-DATA file states. Kept in the non-commercial layer because many of the values rest on European Space Agency Gaia data.",
       "creditLine": "Hypervelocity star candidates: HVS-Catalog v1.0.0, Jian Zhang, Cuihua Du and Shunhong Deng, https://doi.org/10.5281/zenodo.25747101, CC BY 4.0.",
       "layer": "noncommercial",

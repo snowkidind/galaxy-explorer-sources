@@ -1,7 +1,7 @@
 # Galaxy Explorer: data sources
 
 Every data source served at https://galaxy.snowsignals.io, with its licence and how it is used. This list is written from the site's own
-source records each time the data changes. Data version: `phase1-539007cc`. The same list is on the site at
+source records each time the data changes. Data version: `phase1-94cb480e`. The same list is on the site at
 https://galaxy.snowsignals.io/attribution, and as data in [sources.json](sources.json).
 
 ## If you hold rights in a source
@@ -273,7 +273,7 @@ The site earns nothing today: it has no advertising, no sales and no paid access
 - How it is used: Of the catalog's 841 stars, those that have a right ascension, a declination and at least one distance in parsecs or kiloparsecs. The position used is the most precisely written one among the papers; the distance is the middle of the published ones. Positions the catalog took from SIMBAD are not used. Stars beyond the scene are left out.
 - Notes: The catalog was put together by machine reading of papers with human review, and was a few days old when fetched. Some positions are only as fine as the star's name gives them. Every star here is a candidate.
 - Fetched: 2026-12-29
-- SHA-256 of the original file: `a0edb8329c5c97ac8afc4f43de1fc4bd5e7cecdd583772ff5bfbec0a816dd423`
+- SHA-256 of the original file: `653162cf8ba92407714ef433657aadd971798f0560bbcfd73d13cec66efd6364`
 
 ### The Young Stars in the Galactic Center (von Fellenberg et al. 2022), table 4: stars with determined orbital solutions
 
