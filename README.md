@@ -1,7 +1,7 @@
 # Galaxy Explorer: data sources
 
 Every data source served at https://galaxy.snowsignals.io, with its licence and how it is used. This list is written from the site's own
-source records each time the data changes. Data version: `phase1-52a36d4f`. The same list is on the site at
+source records each time the data changes. Data version: `phase1-cd63cc82`. The same list is on the site at
 https://galaxy.snowsignals.io/attribution, and as data in [sources.json](sources.json).
 
 ## If you hold rights in a source
@@ -50,6 +50,8 @@ The site earns nothing today: it has no advertising, no sales and no paid access
 | [Catalogues of Galactic high-mass and low-mass X-ray binaries (Fortin et al. 2023, 2024)](https://binary-revolution.github.io/) | HMXB v2024-08; LMXB as of 2026-12-30 | The two articles are Creative Commons Attribution 4.0; the catalogues' website states Attribution-ShareAlike 4.0. Kept in the non-commercial layer because most distances are from European Space Agency Gaia data. | Non-commercial | X-ray binaries: Fortin et al. 2023 and 2024, Astronomy & Astrophysics, https://binary-revolution.github.io. |
 | [galstreams: a library of Milky Way stellar stream footprints and tracks (Mateu 2023)](https://github.com/cmateu/galstreams) | main branch, fetched 2026-12-30 | BSD 3-Clause License, copyright (c) 2017 Cecilia Mateu: redistribution and use permitted with the copyright notice kept. Kept in the non-commercial layer because some tracks rest on European Space Agency Gaia data. | Non-commercial | Stellar streams: galstreams, C. Mateu 2023, MNRAS, https://github.com/cmateu/galstreams, copyright (c) 2017 Cecilia Mateu, BSD 3-Clause; each track is from the paper named with it. |
 | [Best fit model of the Radcliffe Wave (Konietzka et al. 2024, The Radcliffe Wave is oscillating)](https://doi.org/10.7910/DVN/F98QHY) | Harvard Dataverse, doi:10.7910/DVN/F98QHY | CC0 1.0, as its page at Harvard Dataverse states. Kept in the non-commercial layer because the model rests on cloud distances from European Space Agency Gaia data. | Non-commercial | The Radcliffe Wave: Konietzka et al. 2024, Nature, best fit model, https://doi.org/10.7910/DVN/F98QHY; discovered by Alves et al. 2020. |
+| [Improving the open cluster census. III. Using cluster masses, radii, and dynamics to create a cleaned OC sample (Hunt & Reffert 2024)](https://doi.org/10.1051/0004-6361/202348662) | VizieR J/A+A/686/A42, table clusters | The paper is published under Creative Commons Attribution 4.0. The table was taken from a VizieR mirror; VizieR's terms, as archived on 2025-12-18, read: "Tabular data, spectra or images coming from A&A (J/A+A) are free for a scientific usage." Kept in the non-commercial layer: the clusters are found and measured in European Space Agency Gaia data. | Non-commercial | Open clusters: E. L. Hunt & S. Reffert 2024, A&A 686, A42, table J/A+A/686/A42 at CDS/VizieR; from ESA Gaia DR3 (ESA/Gaia/DPAC). |
+| [The shape of the shell of the Local Bubble (Pelgrims et al. 2020, Modeling the magnetized Local Bubble from dust data)](https://doi.org/10.7910/DVN/RHPVNC) | Harvard Dataverse, doi:10.7910/DVN/RHPVNC, version 1.0 | CC0 1.0, as its page at Harvard Dataverse states. Kept in the non-commercial layer because the surface is drawn from the dust map of Lallement et al. 2019, which rests on European Space Agency Gaia data. | Non-commercial | The Local Bubble's shell: V. Pelgrims et al. 2020, A&A 636, A17, https://doi.org/10.7910/DVN/RHPVNC, from the dust map of Lallement et al. 2019. |
 | [HVS-Catalog: hypervelocity star candidates gathered from the literature (Zhang, Du & Deng)](https://zenodo.org/records/25747101) | v1.0.0, data version 2026-12-01 | Creative Commons Attribution 4.0 for the compiled catalog data, as its LICENSE-DATA file states. Kept in the non-commercial layer because many of the values rest on European Space Agency Gaia data. | Non-commercial | Hypervelocity star candidates: HVS-Catalog v1.0.0, Jian Zhang, Cuihua Du and Shunhong Deng, https://doi.org/10.5281/zenodo.25747101, CC BY 4.0. |
 | [The Young Stars in the Galactic Center (von Fellenberg et al. 2022), table 4: stars with determined orbital solutions](https://doi.org/10.3847/2041-8213/ac68ef) | ApJ Letters 932, L6; arXiv:2205.07595 | Creative Commons Attribution 4.0, as the journal's record for the article states | Open | Orbits of stars around Sagittarius A*: von Fellenberg et al. 2022, ApJ Letters 932, L6, https://doi.org/10.3847/2041-8213/ac68ef, CC BY 4.0. |
 | [IAU Catalog of Star Names (Working Group on Star Names)](https://www.pas.rochester.edu/~emamajek/WGSN/IAU-CSN.txt) | IAU-CSN, last updated 2022-04-04 | Creative Commons Attribution, as the file states for IAU products | Open | Star names: the IAU Catalog of Star Names, IAU Working Group on Star Names. |
@@ -266,6 +268,22 @@ The site earns nothing today: it has no advertising, no sales and no paid access
 - Notes: A fitted model of where the wave runs today. The file's fourth column, the model's vertical speed, is not used.
 - Fetched: 2026-12-29
 - SHA-256 of the original file: `440fdce062309d8f4e061529e723a1b2d18c287d307e6fed37834b6b9259a80b`
+
+### Improving the open cluster census. III. Using cluster masses, radii, and dynamics to create a cleaned OC sample (Hunt & Reffert 2024)
+
+- Id: `hunt-reffert-2024`
+- How it is used: The objects the table types as open clusters that pass the paper's own test for a reliable one (significance above 5 and a color-magnitude class above 0.5), each placed from galactic longitude and latitude and the median of its distance. Moving groups, globular clusters, objects 15 kpc away or more and rejected objects are left out.
+- Notes: Ages are from the paper's fit to each cluster's colors and brightnesses and can be wrong by a factor of two or more. Distances rest on Gaia parallaxes and worsen beyond a few thousand light years.
+- Fetched: 2026-12-29
+- SHA-256 of the original file: `61385aac77a9b9c4dd84f068309a4302d1f2800281d5cee82954516c99e25d2e`
+
+### The shape of the shell of the Local Bubble (Pelgrims et al. 2020, Modeling the magnetized Local Bubble from dust data)
+
+- Id: `pelgrims-2020`
+- How it is used: The sky map of the distance from the Sun to the inner edge of the shell, in its version smoothed to spherical harmonics of degree 10, read every 5 degrees of galactic longitude and latitude and placed with the Sun at (26,582, 0, 68) ly. Drawn as rings of equal latitude every 15 degrees and half-circles of equal longitude every 30.
+- Notes: The inner edge is where the dust first thickens along each direction, by the paper's rule; the smoothing removes detail finer than about 18 degrees. That the map's directions are galactic is Claude's reading: the file does not say, and the surface comes out nearest in the plane and farthest toward the poles, as published.
+- Fetched: 2026-12-29
+- SHA-256 of the original file: `b61344f38534fb3082c059083bfdab3bdac94af53be17b2d103330dbc2611483`
 
 ### HVS-Catalog: hypervelocity star candidates gathered from the literature (Zhang, Du & Deng)
 

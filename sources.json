@@ -1,6 +1,6 @@
 {
   "site": "https://galaxy.snowsignals.io",
-  "dataVersion": "phase1-52a36d4f",
+  "dataVersion": "phase1-cd63cc82",
   "sources": [
     {
       "id": "reid-2019",
@@ -563,6 +563,42 @@
       "referenceDate": null,
       "timeBasis": "as seen from Earth",
       "notes": "A fitted model of where the wave runs today. The file's fourth column, the model's vertical speed, is not used."
+    },
+    {
+      "id": "hunt-reffert-2024",
+      "name": "Improving the open cluster census. III. Using cluster masses, radii, and dynamics to create a cleaned OC sample (Hunt & Reffert 2024)",
+      "version": "VizieR J/A+A/686/A42, table clusters",
+      "url": "https://doi.org/10.1051/0004-6361/202348662",
+      "downloadDate": "2026-12-29",
+      "fingerprint": "61385aac77a9b9c4dd84f068309a4302d1f2800281d5cee82954516c99e25d2e",
+      "license": "The paper is published under Creative Commons Attribution 4.0. The table was taken from a VizieR mirror; VizieR's terms, as archived on 2025-12-18, read: \"Tabular data, spectra or images coming from A&A (J/A+A) are free for a scientific usage.\" Kept in the non-commercial layer: the clusters are found and measured in European Space Agency Gaia data.",
+      "creditLine": "Open clusters: E. L. Hunt & S. Reffert 2024, A&A 686, A42, table J/A+A/686/A42 at CDS/VizieR; from ESA Gaia DR3 (ESA/Gaia/DPAC).",
+      "layer": "noncommercial",
+      "esaInput": "derived",
+      "builtFrom": [],
+      "conversion": "The objects the table types as open clusters that pass the paper's own test for a reliable one (significance above 5 and a color-magnitude class above 0.5), each placed from galactic longitude and latitude and the median of its distance. Moving groups, globular clusters, objects 15 kpc away or more and rejected objects are left out.",
+      "frame": "Galactic longitude and latitude, degrees; distance in parsecs",
+      "referenceDate": null,
+      "timeBasis": "as seen from Earth",
+      "notes": "Ages are from the paper's fit to each cluster's colors and brightnesses and can be wrong by a factor of two or more. Distances rest on Gaia parallaxes and worsen beyond a few thousand light years."
+    },
+    {
+      "id": "pelgrims-2020",
+      "name": "The shape of the shell of the Local Bubble (Pelgrims et al. 2020, Modeling the magnetized Local Bubble from dust data)",
+      "version": "Harvard Dataverse, doi:10.7910/DVN/RHPVNC, version 1.0",
+      "url": "https://doi.org/10.7910/DVN/RHPVNC",
+      "downloadDate": "2026-12-29",
+      "fingerprint": "b61344f38534fb3082c059083bfdab3bdac94af53be17b2d103330dbc2611483",
+      "license": "CC0 1.0, as its page at Harvard Dataverse states. Kept in the non-commercial layer because the surface is drawn from the dust map of Lallement et al. 2019, which rests on European Space Agency Gaia data.",
+      "creditLine": "The Local Bubble's shell: V. Pelgrims et al. 2020, A&A 636, A17, https://doi.org/10.7910/DVN/RHPVNC, from the dust map of Lallement et al. 2019.",
+      "layer": "noncommercial",
+      "esaInput": "derived",
+      "builtFrom": [],
+      "conversion": "The sky map of the distance from the Sun to the inner edge of the shell, in its version smoothed to spherical harmonics of degree 10, read every 5 degrees of galactic longitude and latitude and placed with the Sun at (26,582, 0, 68) ly. Drawn as rings of equal latitude every 15 degrees and half-circles of equal longitude every 30.",
+      "frame": "Galactic longitude and latitude; distance from the Sun in parsecs",
+      "referenceDate": null,
+      "timeBasis": "as seen from Earth",
+      "notes": "The inner edge is where the dust first thickens along each direction, by the paper's rule; the smoothing removes detail finer than about 18 degrees. That the map's directions are galactic is Claude's reading: the file does not say, and the surface comes out nearest in the plane and farthest toward the poles, as published."
     },
     {
       "id": "hvs-catalog",
