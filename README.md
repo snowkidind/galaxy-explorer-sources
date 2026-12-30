@@ -1,7 +1,7 @@
 # Galaxy Explorer: data sources
 
 Every data source served at https://galaxy.snowsignals.io, with its licence and how it is used. This list is written from the site's own
-source records each time the data changes. Data version: `phase1-539007cc`. The same list is on the site at
+source records each time the data changes. Data version: `phase1-2a329c79`. The same list is on the site at
 https://galaxy.snowsignals.io/attribution, and as data in [sources.json](sources.json).
 
 ## If you hold rights in a source
@@ -193,7 +193,7 @@ The site earns nothing today: it has no advertising, no sales and no paid access
 - Id: `presets`
 - How it is used: Imported unchanged. Viewpoints are places to look from, with no object there. Arm presets are points on the fitted arm center lines.
 - Fetched: 2026-12-28
-- SHA-256 of the original file: `b987992851b12adf50f849b35b4d61b366da051409cc8a1d2473a813d335eb5d`
+- SHA-256 of the original file: `4b0bb8a049c731373c5ec69eceac38c8b023f5a125360e5bb3281ebe7633ec52`
 
 ### Physical properties of molecular clouds for the entire Milky Way disk (Miville-Deschênes, Murray & Lee 2017)
 
