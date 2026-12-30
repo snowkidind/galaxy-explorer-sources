@@ -1,6 +1,6 @@
 {
   "site": "https://galaxy.snowsignals.io",
-  "dataVersion": "phase1-2a329c79",
+  "dataVersion": "phase1-539007cc",
   "sources": [
     {
       "id": "reid-2019",
@@ -386,7 +386,7 @@
       "version": "presets.json, 2026-12-29",
       "url": "https://galaxy.snowsignals.io/api/v1/places",
       "downloadDate": "2026-12-28",
-      "fingerprint": "4b0bb8a049c731373c5ec69eceac38c8b023f5a125360e5bb3281ebe7633ec52",
+      "fingerprint": "b987992851b12adf50f849b35b4d61b366da051409cc8a1d2473a813d335eb5d",
       "license": "Our own compilation",
       "creditLine": "Viewpoints and preset places: compiled for this site.",
       "layer": "open",
