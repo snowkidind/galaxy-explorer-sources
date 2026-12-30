@@ -1,6 +1,6 @@
 {
   "site": "https://galaxy.snowsignals.io",
-  "dataVersion": "phase1-f35ce6e5",
+  "dataVersion": "phase1-eab2df16",
   "sources": [
     {
       "id": "reid-2019",
@@ -545,6 +545,24 @@
       "referenceDate": null,
       "timeBasis": "as seen from Earth",
       "notes": "A track is a line fitted through a stream's stars by the paper named; for some streams the distance along the track is a rough estimate."
+    },
+    {
+      "id": "konietzka-2024",
+      "name": "Best fit model of the Radcliffe Wave (Konietzka et al. 2024, The Radcliffe Wave is oscillating)",
+      "version": "Harvard Dataverse, doi:10.7910/DVN/F98QHY",
+      "url": "https://doi.org/10.7910/DVN/F98QHY",
+      "downloadDate": "2026-12-29",
+      "fingerprint": "440fdce062309d8f4e061529e723a1b2d18c287d307e6fed37834b6b9259a80b",
+      "license": "CC0 1.0, as its page at Harvard Dataverse states. Kept in the non-commercial layer because the model rests on cloud distances from European Space Agency Gaia data.",
+      "creditLine": "The Radcliffe Wave: Konietzka et al. 2024, Nature, best fit model, https://doi.org/10.7910/DVN/F98QHY; discovered by Alves et al. 2020.",
+      "layer": "noncommercial",
+      "esaInput": "derived",
+      "builtFrom": [],
+      "conversion": "The model's 1,500 points, given in parsecs from the Sun (x toward the galactic center, y in the direction the galaxy turns, z up), thinned to 64 and moved to this site's axes with the Sun at (26,582, 0, 68) ly.",
+      "frame": "Cartesian, centered on the Sun, galactic axes, parsecs",
+      "referenceDate": null,
+      "timeBasis": "as seen from Earth",
+      "notes": "A fitted model of where the wave runs today. The file's fourth column, the model's vertical speed, is not used."
     },
     {
       "id": "iau-star-names",

@@ -1,7 +1,7 @@
 # Galaxy Explorer: data sources
 
 Every data source served at https://galaxy.snowsignals.io, with its licence and how it is used. This list is written from the site's own
-source records each time the data changes. Data version: `phase1-f35ce6e5`. The same list is on the site at
+source records each time the data changes. Data version: `phase1-eab2df16`. The same list is on the site at
 https://galaxy.snowsignals.io/attribution, and as data in [sources.json](sources.json).
 
 ## If you hold rights in a source
@@ -49,6 +49,7 @@ The site earns nothing today: it has no advertising, no sales and no paid access
 | [The Extrasolar Planets Encyclopaedia (exoplanet.eu)](https://exoplanet.eu/) | queried 2026-12-30 | Creative Commons Attribution 4.0 International, as the site's readme states. Kept in the non-commercial layer because many of the star distances it gathers rest on European Space Agency Gaia data. | Non-commercial | Stars with planets: The Extrasolar Planets Encyclopaedia, https://exoplanet.eu (Observatoire de Paris), CC BY 4.0. |
 | [Catalogues of Galactic high-mass and low-mass X-ray binaries (Fortin et al. 2023, 2024)](https://binary-revolution.github.io/) | HMXB v2024-08; LMXB as of 2026-12-30 | The two articles are Creative Commons Attribution 4.0; the catalogues' website states Attribution-ShareAlike 4.0. Kept in the non-commercial layer because most distances are from European Space Agency Gaia data. | Non-commercial | X-ray binaries: Fortin et al. 2023 and 2024, Astronomy & Astrophysics, https://binary-revolution.github.io. |
 | [galstreams: a library of Milky Way stellar stream footprints and tracks (Mateu 2023)](https://github.com/cmateu/galstreams) | main branch, fetched 2026-12-30 | BSD 3-Clause License, copyright (c) 2017 Cecilia Mateu: redistribution and use permitted with the copyright notice kept. Kept in the non-commercial layer because some tracks rest on European Space Agency Gaia data. | Non-commercial | Stellar streams: galstreams, C. Mateu 2023, MNRAS, https://github.com/cmateu/galstreams, copyright (c) 2017 Cecilia Mateu, BSD 3-Clause; each track is from the paper named with it. |
+| [Best fit model of the Radcliffe Wave (Konietzka et al. 2024, The Radcliffe Wave is oscillating)](https://doi.org/10.7910/DVN/F98QHY) | Harvard Dataverse, doi:10.7910/DVN/F98QHY | CC0 1.0, as its page at Harvard Dataverse states. Kept in the non-commercial layer because the model rests on cloud distances from European Space Agency Gaia data. | Non-commercial | The Radcliffe Wave: Konietzka et al. 2024, Nature, best fit model, https://doi.org/10.7910/DVN/F98QHY; discovered by Alves et al. 2020. |
 | [IAU Catalog of Star Names (Working Group on Star Names)](https://www.pas.rochester.edu/~emamajek/WGSN/IAU-CSN.txt) | IAU-CSN, last updated 2022-04-04 | Creative Commons Attribution, as the file states for IAU products | Open | Star names: the IAU Catalog of Star Names, IAU Working Group on Star Names. |
 | [APOGEE DR14 distances value-added catalog (SDSS-IV)](https://data.sdss.org/sas/dr14/apogee/vac/apogee-distances/) | SDSS Data Release 14, apogee_distances-DR14.fits and allStar-l31c.2.fits | SDSS data releases are in the public domain | Open | Star distances: the APOGEE DR14 distances catalog, Sloan Digital Sky Survey IV. Sky positions and near-infrared brightness: the Two Micron All Sky Survey. |
 | [Hipparcos, the New Reduction (van Leeuwen 2007)](https://gea.esac.esa.int/archive/) | ESA Gaia archive table public.hipparcos_newreduction; Astronomy & Astrophysics 474, 653 | CC BY-NC 3.0 IGO | Non-commercial | Star positions, distances and brightness: the Hipparcos catalog, new reduction (van Leeuwen 2007). Credit: ESA. |
@@ -255,6 +256,14 @@ The site earns nothing today: it has no advertising, no sales and no paid access
 - Notes: A track is a line fitted through a stream's stars by the paper named; for some streams the distance along the track is a rough estimate.
 - Fetched: 2026-12-29
 - SHA-256 of the original file: `c80aaf04cc29bcdba6a460bbda8bb1216be1896bc083ffbe68fbc4e5bb53830e`
+
+### Best fit model of the Radcliffe Wave (Konietzka et al. 2024, The Radcliffe Wave is oscillating)
+
+- Id: `konietzka-2024`
+- How it is used: The model's 1,500 points, given in parsecs from the Sun (x toward the galactic center, y in the direction the galaxy turns, z up), thinned to 64 and moved to this site's axes with the Sun at (26,582, 0, 68) ly.
+- Notes: A fitted model of where the wave runs today. The file's fourth column, the model's vertical speed, is not used.
+- Fetched: 2026-12-29
+- SHA-256 of the original file: `440fdce062309d8f4e061529e723a1b2d18c287d307e6fed37834b6b9259a80b`
 
 ### IAU Catalog of Star Names (Working Group on Star Names)
 
