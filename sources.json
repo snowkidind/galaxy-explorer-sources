@@ -1,6 +1,6 @@
 {
   "site": "https://galaxy.snowsignals.io",
-  "dataVersion": "phase1-eab2df16",
+  "dataVersion": "phase1-539007cc",
   "sources": [
     {
       "id": "reid-2019",
@@ -563,6 +563,42 @@
       "referenceDate": null,
       "timeBasis": "as seen from Earth",
       "notes": "A fitted model of where the wave runs today. The file's fourth column, the model's vertical speed, is not used."
+    },
+    {
+      "id": "hvs-catalog",
+      "name": "HVS-Catalog: hypervelocity star candidates gathered from the literature (Zhang, Du & Deng)",
+      "version": "v1.0.0, data version 2026-12-01",
+      "url": "https://zenodo.org/records/25747101",
+      "downloadDate": "2026-12-29",
+      "fingerprint": "a0edb8329c5c97ac8afc4f43de1fc4bd5e7cecdd583772ff5bfbec0a816dd423",
+      "license": "Creative Commons Attribution 4.0 for the compiled catalog data, as its LICENSE-DATA file states. Kept in the non-commercial layer because many of the values rest on European Space Agency Gaia data.",
+      "creditLine": "Hypervelocity star candidates: HVS-Catalog v1.0.0, Jian Zhang, Cuihua Du and Shunhong Deng, https://doi.org/10.5281/zenodo.25747101, CC BY 4.0.",
+      "layer": "noncommercial",
+      "esaInput": "derived",
+      "builtFrom": [],
+      "conversion": "Of the catalog's 841 stars, those that have a right ascension, a declination and at least one distance in parsecs or kiloparsecs. The position used is the most precisely written one among the papers; the distance is the middle of the published ones. Positions the catalog took from SIMBAD are not used. Stars beyond the scene are left out.",
+      "frame": "Equatorial right ascension and declination in degrees; distance in kiloparsecs",
+      "referenceDate": null,
+      "timeBasis": "as seen from Earth",
+      "notes": "The catalog was put together by machine reading of papers with human review, and was a few days old when fetched. Some positions are only as fine as the star's name gives them. Every star here is a candidate."
+    },
+    {
+      "id": "von-fellenberg-2022",
+      "name": "The Young Stars in the Galactic Center (von Fellenberg et al. 2022), table 4: stars with determined orbital solutions",
+      "version": "ApJ Letters 932, L6; arXiv:2205.07595",
+      "url": "https://doi.org/10.3847/2041-8213/ac68ef",
+      "downloadDate": "2026-12-29",
+      "fingerprint": "72febe692797d472a9910369de1e40afdba3094b7aa9bf4092c9025ddac9a64f",
+      "license": "Creative Commons Attribution 4.0, as the journal's record for the article states",
+      "creditLine": "Orbits of stars around Sagittarius A*: von Fellenberg et al. 2022, ApJ Letters 932, L6, https://doi.org/10.3847/2041-8213/ac68ef, CC BY 4.0.",
+      "layer": "open",
+      "esaInput": "none",
+      "builtFrom": [],
+      "conversion": "Each star's ellipse worked out from the table's semi-major axis, eccentricity, inclination, position angle of the ascending node and argument of pericenter, as 96 points. An arc second on the sky is taken as 0.129 light years, the width it has at this site's distance to the center, 26,582 ly. The ellipses are set around this site's Galactic center place and turned from the sky's north, east and line of sight into this site's axes.",
+      "frame": "Orbital elements as seen on the sky: semi-major axis in arc seconds, angles in degrees, period in years",
+      "referenceDate": null,
+      "timeBasis": "as seen from Earth",
+      "notes": "The table was read from a web rendering of the paper, not from the journal's own file, and has not been checked row by row against it. Which end of each orbit is nearer to us rests on the usual convention for these angles."
     },
     {
       "id": "iau-star-names",

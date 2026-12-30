@@ -1,7 +1,7 @@
 # Galaxy Explorer: data sources
 
 Every data source served at https://galaxy.snowsignals.io, with its licence and how it is used. This list is written from the site's own
-source records each time the data changes. Data version: `phase1-eab2df16`. The same list is on the site at
+source records each time the data changes. Data version: `phase1-539007cc`. The same list is on the site at
 https://galaxy.snowsignals.io/attribution, and as data in [sources.json](sources.json).
 
 ## If you hold rights in a source
@@ -50,6 +50,8 @@ The site earns nothing today: it has no advertising, no sales and no paid access
 | [Catalogues of Galactic high-mass and low-mass X-ray binaries (Fortin et al. 2023, 2024)](https://binary-revolution.github.io/) | HMXB v2024-08; LMXB as of 2026-12-30 | The two articles are Creative Commons Attribution 4.0; the catalogues' website states Attribution-ShareAlike 4.0. Kept in the non-commercial layer because most distances are from European Space Agency Gaia data. | Non-commercial | X-ray binaries: Fortin et al. 2023 and 2024, Astronomy & Astrophysics, https://binary-revolution.github.io. |
 | [galstreams: a library of Milky Way stellar stream footprints and tracks (Mateu 2023)](https://github.com/cmateu/galstreams) | main branch, fetched 2026-12-30 | BSD 3-Clause License, copyright (c) 2017 Cecilia Mateu: redistribution and use permitted with the copyright notice kept. Kept in the non-commercial layer because some tracks rest on European Space Agency Gaia data. | Non-commercial | Stellar streams: galstreams, C. Mateu 2023, MNRAS, https://github.com/cmateu/galstreams, copyright (c) 2017 Cecilia Mateu, BSD 3-Clause; each track is from the paper named with it. |
 | [Best fit model of the Radcliffe Wave (Konietzka et al. 2024, The Radcliffe Wave is oscillating)](https://doi.org/10.7910/DVN/F98QHY) | Harvard Dataverse, doi:10.7910/DVN/F98QHY | CC0 1.0, as its page at Harvard Dataverse states. Kept in the non-commercial layer because the model rests on cloud distances from European Space Agency Gaia data. | Non-commercial | The Radcliffe Wave: Konietzka et al. 2024, Nature, best fit model, https://doi.org/10.7910/DVN/F98QHY; discovered by Alves et al. 2020. |
+| [HVS-Catalog: hypervelocity star candidates gathered from the literature (Zhang, Du & Deng)](https://zenodo.org/records/25747101) | v1.0.0, data version 2026-12-01 | Creative Commons Attribution 4.0 for the compiled catalog data, as its LICENSE-DATA file states. Kept in the non-commercial layer because many of the values rest on European Space Agency Gaia data. | Non-commercial | Hypervelocity star candidates: HVS-Catalog v1.0.0, Jian Zhang, Cuihua Du and Shunhong Deng, https://doi.org/10.5281/zenodo.25747101, CC BY 4.0. |
+| [The Young Stars in the Galactic Center (von Fellenberg et al. 2022), table 4: stars with determined orbital solutions](https://doi.org/10.3847/2041-8213/ac68ef) | ApJ Letters 932, L6; arXiv:2205.07595 | Creative Commons Attribution 4.0, as the journal's record for the article states | Open | Orbits of stars around Sagittarius A*: von Fellenberg et al. 2022, ApJ Letters 932, L6, https://doi.org/10.3847/2041-8213/ac68ef, CC BY 4.0. |
 | [IAU Catalog of Star Names (Working Group on Star Names)](https://www.pas.rochester.edu/~emamajek/WGSN/IAU-CSN.txt) | IAU-CSN, last updated 2022-04-04 | Creative Commons Attribution, as the file states for IAU products | Open | Star names: the IAU Catalog of Star Names, IAU Working Group on Star Names. |
 | [APOGEE DR14 distances value-added catalog (SDSS-IV)](https://data.sdss.org/sas/dr14/apogee/vac/apogee-distances/) | SDSS Data Release 14, apogee_distances-DR14.fits and allStar-l31c.2.fits | SDSS data releases are in the public domain | Open | Star distances: the APOGEE DR14 distances catalog, Sloan Digital Sky Survey IV. Sky positions and near-infrared brightness: the Two Micron All Sky Survey. |
 | [Hipparcos, the New Reduction (van Leeuwen 2007)](https://gea.esac.esa.int/archive/) | ESA Gaia archive table public.hipparcos_newreduction; Astronomy & Astrophysics 474, 653 | CC BY-NC 3.0 IGO | Non-commercial | Star positions, distances and brightness: the Hipparcos catalog, new reduction (van Leeuwen 2007). Credit: ESA. |
@@ -264,6 +266,22 @@ The site earns nothing today: it has no advertising, no sales and no paid access
 - Notes: A fitted model of where the wave runs today. The file's fourth column, the model's vertical speed, is not used.
 - Fetched: 2026-12-29
 - SHA-256 of the original file: `440fdce062309d8f4e061529e723a1b2d18c287d307e6fed37834b6b9259a80b`
+
+### HVS-Catalog: hypervelocity star candidates gathered from the literature (Zhang, Du & Deng)
+
+- Id: `hvs-catalog`
+- How it is used: Of the catalog's 841 stars, those that have a right ascension, a declination and at least one distance in parsecs or kiloparsecs. The position used is the most precisely written one among the papers; the distance is the middle of the published ones. Positions the catalog took from SIMBAD are not used. Stars beyond the scene are left out.
+- Notes: The catalog was put together by machine reading of papers with human review, and was a few days old when fetched. Some positions are only as fine as the star's name gives them. Every star here is a candidate.
+- Fetched: 2026-12-29
+- SHA-256 of the original file: `a0edb8329c5c97ac8afc4f43de1fc4bd5e7cecdd583772ff5bfbec0a816dd423`
+
+### The Young Stars in the Galactic Center (von Fellenberg et al. 2022), table 4: stars with determined orbital solutions
+
+- Id: `von-fellenberg-2022`
+- How it is used: Each star's ellipse worked out from the table's semi-major axis, eccentricity, inclination, position angle of the ascending node and argument of pericenter, as 96 points. An arc second on the sky is taken as 0.129 light years, the width it has at this site's distance to the center, 26,582 ly. The ellipses are set around this site's Galactic center place and turned from the sky's north, east and line of sight into this site's axes.
+- Notes: The table was read from a web rendering of the paper, not from the journal's own file, and has not been checked row by row against it. Which end of each orbit is nearer to us rests on the usual convention for these angles.
+- Fetched: 2026-12-29
+- SHA-256 of the original file: `72febe692797d472a9910369de1e40afdba3094b7aa9bf4092c9025ddac9a64f`
 
 ### IAU Catalog of Star Names (Working Group on Star Names)
 
