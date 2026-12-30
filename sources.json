@@ -1,6 +1,6 @@
 {
   "site": "https://galaxy.snowsignals.io",
-  "dataVersion": "phase1-1e36417d",
+  "dataVersion": "phase1-f35ce6e5",
   "sources": [
     {
       "id": "reid-2019",
@@ -401,6 +401,24 @@
       "referenceDate": null,
       "timeBasis": "not applicable",
       "notes": ""
+    },
+    {
+      "id": "miville-deschenes-2017",
+      "name": "Physical properties of molecular clouds for the entire Milky Way disk (Miville-Deschênes, Murray & Lee 2017)",
+      "version": "ApJ 834, 57; the catalog table, 8,107 clouds",
+      "url": "https://doi.org/10.7910/DVN/QR9CFW",
+      "downloadDate": "2026-12-29",
+      "fingerprint": "1e32dc9d5f26c1ec10650653ffa4144a790c8a9671d678c5a9b67b8f25c9c6ee",
+      "license": "Creative Commons Zero v1.0 Universal, as the catalog's record at Harvard Dataverse states",
+      "creditLine": "Molecular clouds: Miville-Deschênes, Murray & Lee 2017, ApJ 834, 57, https://doi.org/10.7910/DVN/QR9CFW.",
+      "layer": "open",
+      "esaInput": "none",
+      "builtFrom": [],
+      "conversion": "Each cloud placed from its galactic longitude and latitude at the distance the catalog prefers of its near and far ones, with the Sun at (26,582, 0, 68) ly. Its width is twice the catalog's size at that distance. Clouds beyond the map are left out.",
+      "frame": "Heliocentric galactic longitude and latitude in degrees; distance in kiloparsecs; size in parsecs",
+      "referenceDate": null,
+      "timeBasis": "as seen from Earth",
+      "notes": "The copy read is NASA HEASARC's table mwmc, which holds the same catalog; the Dataverse site refused requests on the day it was fetched. Distances are kinematic: worked out from the cloud's speed along the line of sight and a model of how the galaxy turns. Inside the Sun's orbit that gives two answers, near and far, and the catalog's choice between them can be wrong."
     },
     {
       "id": "wise-hii-v2.2",

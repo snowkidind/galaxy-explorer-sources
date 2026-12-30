@@ -1,7 +1,7 @@
 # Galaxy Explorer: data sources
 
 Every data source served at https://galaxy.snowsignals.io, with its licence and how it is used. This list is written from the site's own
-source records each time the data changes. Data version: `phase1-1e36417d`. The same list is on the site at
+source records each time the data changes. Data version: `phase1-f35ce6e5`. The same list is on the site at
 https://galaxy.snowsignals.io/attribution, and as data in [sources.json](sources.json).
 
 ## If you hold rights in a source
@@ -41,6 +41,7 @@ The site earns nothing today: it has no advertising, no sales and no paid access
 | [Vallée 2016, A substructure inside spiral arms, and a mirror image across the galactic meridian](https://arxiv.org/abs/1602.02183) | The Astronomical Journal 151, 55 (arXiv:1602.02183) | Published values, used with citation | Open | A four-arm model of the galaxy with one pitch angle: Vallée 2016, AJ 151, 55. |
 | [Lin et al. 2026 (spiral structure traced by classical Cepheids)](https://arxiv.org/abs/2609.34208) | arXiv:2609.34208 | CC BY 4.0 | Non-commercial | A whole-galaxy model of the spiral arms from Cepheid variable stars: Lin et al. 2026, arXiv:2609.34208. It uses data from the European Space Agency mission Gaia (ESA/Gaia/DPAC). |
 | [Galaxy Explorer preset places](https://galaxy.snowsignals.io/api/v1/places) | presets.json, 2026-12-29 | Our own compilation | Open | Viewpoints and preset places: compiled for this site. |
+| [Physical properties of molecular clouds for the entire Milky Way disk (Miville-Deschênes, Murray & Lee 2017)](https://doi.org/10.7910/DVN/QR9CFW) | ApJ 834, 57; the catalog table, 8,107 clouds | Creative Commons Zero v1.0 Universal, as the catalog's record at Harvard Dataverse states | Open | Molecular clouds: Miville-Deschênes, Murray & Lee 2017, ApJ 834, 57, https://doi.org/10.7910/DVN/QR9CFW. |
 | [WISE Catalog of Galactic H II Regions, version 2.2 (Anderson et al. 2014)](https://irsa.ipac.caltech.edu/data/WISE/docs/release/HII/) | v2.2, table wisegalhii at NASA/IPAC IRSA | CC0, as IRSA states for data from NASA-funded projects; free for commercial and non-commercial use with acknowledgment | Open | Star-forming clouds: the WISE Catalog of Galactic H II Regions, Anderson et al. 2014, ApJS 212, 1, from the NASA/IPAC Infrared Science Archive. |
 | [Ranasinghe & Leahy 2023, A Statistical Analysis of Galactic Radio Supernova Remnants](https://doi.org/10.3847/1538-4365/acc1de) | ApJS 265, 53, table 1 (machine-readable) | CC BY 4.0 | Open | Supernova remnants: Ranasinghe & Leahy 2023, ApJS 265, 53. |
 | [ATNF Pulsar Catalogue (Manchester, Hobbs, Teoh & Hobbs 2005)](https://www.atnf.csiro.au/research/pulsar/psrcat/) | 2.8.1, 2026-06-18 | GNU General Public License version 3 or later, as the download page states for the PSRCAT package this file is part of. The same page says the programs and databases remain the property of ATNF, CSIRO, and the catalogue's front page speaks of access for bona fide research purposes. Held in the non-commercial layer on the owner's decision of 2026-12-30, to be taken out if CSIRO objects. | Non-commercial | Pulsars: the ATNF Pulsar Catalogue, Manchester, Hobbs, Teoh & Hobbs 2005, AJ 129, 1993, https://www.atnf.csiro.au/research/pulsar/psrcat (Australia Telescope National Facility, CSIRO). |
@@ -190,6 +191,14 @@ The site earns nothing today: it has no advertising, no sales and no paid access
 - How it is used: Imported unchanged. Viewpoints are places to look from, with no object there. Arm presets are points on the fitted arm center lines.
 - Fetched: 2026-12-28
 - SHA-256 of the original file: `b987992851b12adf50f849b35b4d61b366da051409cc8a1d2473a813d335eb5d`
+
+### Physical properties of molecular clouds for the entire Milky Way disk (Miville-Deschênes, Murray & Lee 2017)
+
+- Id: `miville-deschenes-2017`
+- How it is used: Each cloud placed from its galactic longitude and latitude at the distance the catalog prefers of its near and far ones, with the Sun at (26,582, 0, 68) ly. Its width is twice the catalog's size at that distance. Clouds beyond the map are left out.
+- Notes: The copy read is NASA HEASARC's table mwmc, which holds the same catalog; the Dataverse site refused requests on the day it was fetched. Distances are kinematic: worked out from the cloud's speed along the line of sight and a model of how the galaxy turns. Inside the Sun's orbit that gives two answers, near and far, and the catalog's choice between them can be wrong.
+- Fetched: 2026-12-29
+- SHA-256 of the original file: `1e32dc9d5f26c1ec10650653ffa4144a790c8a9671d678c5a9b67b8f25c9c6ee`
 
 ### WISE Catalog of Galactic H II Regions, version 2.2 (Anderson et al. 2014)
 
