@@ -1,7 +1,7 @@
 # Galaxy Explorer: data sources
 
 Every data source served at https://galaxy.snowsignals.io, with its licence and how it is used. This list is written from the site's own
-source records each time the data changes. Data version: `phase1-73827621`. The same list is on the site at
+source records each time the data changes. Data version: `phase1-1e36417d`. The same list is on the site at
 https://galaxy.snowsignals.io/attribution, and as data in [sources.json](sources.json).
 
 ## If you hold rights in a source
@@ -44,6 +44,10 @@ The site earns nothing today: it has no advertising, no sales and no paid access
 | [WISE Catalog of Galactic H II Regions, version 2.2 (Anderson et al. 2014)](https://irsa.ipac.caltech.edu/data/WISE/docs/release/HII/) | v2.2, table wisegalhii at NASA/IPAC IRSA | CC0, as IRSA states for data from NASA-funded projects; free for commercial and non-commercial use with acknowledgment | Open | Star-forming clouds: the WISE Catalog of Galactic H II Regions, Anderson et al. 2014, ApJS 212, 1, from the NASA/IPAC Infrared Science Archive. |
 | [Ranasinghe & Leahy 2023, A Statistical Analysis of Galactic Radio Supernova Remnants](https://doi.org/10.3847/1538-4365/acc1de) | ApJS 265, 53, table 1 (machine-readable) | CC BY 4.0 | Open | Supernova remnants: Ranasinghe & Leahy 2023, ApJS 265, 53. |
 | [ATNF Pulsar Catalogue (Manchester, Hobbs, Teoh & Hobbs 2005)](https://www.atnf.csiro.au/research/pulsar/psrcat/) | 2.8.1, 2026-06-18 | GNU General Public License version 3 or later, as the download page states for the PSRCAT package this file is part of. The same page says the programs and databases remain the property of ATNF, CSIRO, and the catalogue's front page speaks of access for bona fide research purposes. Held in the non-commercial layer on the owner's decision of 2026-12-30, to be taken out if CSIRO objects. | Non-commercial | Pulsars: the ATNF Pulsar Catalogue, Manchester, Hobbs, Teoh & Hobbs 2005, AJ 129, 1993, https://www.atnf.csiro.au/research/pulsar/psrcat (Australia Telescope National Facility, CSIRO). |
+| [Catalog of Parameters for Milky Way Globular Clusters (Harris 1996, 2010 edition)](https://physics.mcmaster.ca/~harris/mwgc.dat) | December 2010 edition | The file's own terms: a third party who supplies the catalog to others must refer to the original source, the McMaster website, and must do so without charge of any fee. Served here only while the site earns nothing. | Non-commercial | Globular clusters: W. E. Harris 1996, AJ 112, 1487, 2010 edition, https://physics.mcmaster.ca/~harris/mwgc.dat (McMaster University). |
+| [The Extrasolar Planets Encyclopaedia (exoplanet.eu)](https://exoplanet.eu/) | queried 2026-12-30 | Creative Commons Attribution 4.0 International, as the site's readme states. Kept in the non-commercial layer because many of the star distances it gathers rest on European Space Agency Gaia data. | Non-commercial | Stars with planets: The Extrasolar Planets Encyclopaedia, https://exoplanet.eu (Observatoire de Paris), CC BY 4.0. |
+| [Catalogues of Galactic high-mass and low-mass X-ray binaries (Fortin et al. 2023, 2024)](https://binary-revolution.github.io/) | HMXB v2024-08; LMXB as of 2026-12-30 | The two articles are Creative Commons Attribution 4.0; the catalogues' website states Attribution-ShareAlike 4.0. Kept in the non-commercial layer because most distances are from European Space Agency Gaia data. | Non-commercial | X-ray binaries: Fortin et al. 2023 and 2024, Astronomy & Astrophysics, https://binary-revolution.github.io. |
+| [galstreams: a library of Milky Way stellar stream footprints and tracks (Mateu 2023)](https://github.com/cmateu/galstreams) | main branch, fetched 2026-12-30 | BSD 3-Clause License, copyright (c) 2017 Cecilia Mateu: redistribution and use permitted with the copyright notice kept. Kept in the non-commercial layer because some tracks rest on European Space Agency Gaia data. | Non-commercial | Stellar streams: galstreams, C. Mateu 2023, MNRAS, https://github.com/cmateu/galstreams, copyright (c) 2017 Cecilia Mateu, BSD 3-Clause; each track is from the paper named with it. |
 | [IAU Catalog of Star Names (Working Group on Star Names)](https://www.pas.rochester.edu/~emamajek/WGSN/IAU-CSN.txt) | IAU-CSN, last updated 2022-04-04 | Creative Commons Attribution, as the file states for IAU products | Open | Star names: the IAU Catalog of Star Names, IAU Working Group on Star Names. |
 | [APOGEE DR14 distances value-added catalog (SDSS-IV)](https://data.sdss.org/sas/dr14/apogee/vac/apogee-distances/) | SDSS Data Release 14, apogee_distances-DR14.fits and allStar-l31c.2.fits | SDSS data releases are in the public domain | Open | Star distances: the APOGEE DR14 distances catalog, Sloan Digital Sky Survey IV. Sky positions and near-infrared brightness: the Two Micron All Sky Survey. |
 | [Hipparcos, the New Reduction (van Leeuwen 2007)](https://gea.esac.esa.int/archive/) | ESA Gaia archive table public.hipparcos_newreduction; Astronomy & Astrophysics 474, 653 | CC BY-NC 3.0 IGO | Non-commercial | Star positions, distances and brightness: the Hipparcos catalog, new reduction (van Leeuwen 2007). Credit: ESA. |
@@ -210,6 +214,38 @@ The site earns nothing today: it has no advertising, no sales and no paid access
 - Notes: Most distances are from the dispersion of the pulses and depend on a model of the gas between: they can be wrong by tens of percent, and for some by more. Some parallaxes may rest on optical measurements of a companion star.
 - Fetched: 2026-12-29
 - SHA-256 of the original file: `29e423e5878d8b97e397425b6a1fe1529396a7b25909e3c1d56924641db6c63b`
+
+### Catalog of Parameters for Milky Way Globular Clusters (Harris 1996, 2010 edition)
+
+- Id: `harris-2010`
+- How it is used: Each cluster placed from the catalog's galactic longitude and latitude and its distance from the Sun, with the Sun at (26,582, 0, 68) ly. Clusters beyond the map are left out.
+- Notes: Distances come from the brightness of each cluster's horizontal-branch stars; the catalog gives no uncertainty for them.
+- Fetched: 2026-12-29
+- SHA-256 of the original file: `b457a690adc422fb2e8e05a23e1de50b62d1d5ac10dce99963c956c1b17ca658`
+
+### The Extrasolar Planets Encyclopaedia (exoplanet.eu)
+
+- Id: `exoplanet-eu`
+- How it is used: One dot for each star name that has a position and a distance, placed from right ascension, declination and distance. Its planets are listed in words. Entries with no host star, and stars beyond the map, are left out.
+- Notes: The encyclopaedia lists companions up to 60 times the mass of Jupiter, so some entries are brown dwarfs rather than planets. Distances are gathered from many papers and carry no uncertainty here.
+- Fetched: 2026-12-29
+- SHA-256 of the original file: `8b77d0f426558e42ba592d1afd4ef5ac7faad5e60c240998643156b6630add35`
+
+### Catalogues of Galactic high-mass and low-mass X-ray binaries (Fortin et al. 2023, 2024)
+
+- Id: `fortin-xrb`
+- How it is used: Each binary that has a distance placed from right ascension, declination and that distance. For the low-mass catalogue the distance is its merged value. Binaries beyond the map are left out.
+- Notes: Held on the owner's decision of 2026-12-30 that sources are published and taken out if their holder objects. Many distances are uncertain by a fifth or more.
+- Fetched: 2026-12-29
+- SHA-256 of the original file: `33b304205b9d4b9a08801e833f98183111bd7893b0b55b4c8f0d4c2f094d1fcc`
+
+### galstreams: a library of Milky Way stellar stream footprints and tracks (Mateu 2023)
+
+- Id: `galstreams`
+- How it is used: For each stream the library's chosen track, thinned to at most 64 points, each placed from right ascension, declination and distance. Points beyond the scene are left out.
+- Notes: A track is a line fitted through a stream's stars by the paper named; for some streams the distance along the track is a rough estimate.
+- Fetched: 2026-12-29
+- SHA-256 of the original file: `c80aaf04cc29bcdba6a460bbda8bb1216be1896bc083ffbe68fbc4e5bb53830e`
 
 ### IAU Catalog of Star Names (Working Group on Star Names)
 
