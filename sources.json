@@ -1,6 +1,6 @@
 {
   "site": "https://galaxy.snowsignals.io",
-  "dataVersion": "phase1-7aae793f",
+  "dataVersion": "phase1-0f6e8fc8",
   "sources": [
     {
       "id": "reid-2019",
@@ -721,7 +721,8 @@
       "esaInput": "derived",
       "builtFrom": [
         "hipparcos-2007",
-        "gaia-dr3-nearby"
+        "gaia-dr3-nearby",
+        "gaia-dr3-bright"
       ],
       "conversion": "The file names each star by its number in the Bright Star Catalogue (Hoffleit & Warren 1991, fetched from the Harvard-Smithsonian Telescope Data Center copy). Each is found among the Hipparcos and Gaia stars held here as the star within 0.08 degrees of the catalogue's position whose brightness is nearest. Lines are drawn between the stars' measured places. A star not held here is left out and the line is broken there.",
       "frame": "Star numbers of the Bright Star Catalogue, 5th revised edition",
@@ -800,6 +801,24 @@
       "referenceDate": "2016.0",
       "timeBasis": "as seen from Earth",
       "notes": "Positions are for 2016.0. No color is held for these stars yet, so they are drawn white."
+    },
+    {
+      "id": "gaia-dr3-bright",
+      "name": "Gaia Data Release 3, stars brighter than magnitude 10",
+      "version": "ESA Gaia archive table gaiadr3.gaia_source, phot_g_mean_mag < 10 and parallax_over_error >= 5",
+      "url": "https://gea.esac.esa.int/archive/",
+      "downloadDate": "2026-12-30",
+      "fingerprint": "bddb4974913591e4b17281dbba36dfad3566540a53639a7e59b5003a26ac4e0e",
+      "license": "CC BY-NC 3.0 IGO",
+      "creditLine": "Star positions, distances and brightness: Gaia Data Release 3. Credit: ESA/Gaia/DPAC.",
+      "layer": "noncommercial",
+      "esaInput": "derived",
+      "builtFrom": [],
+      "conversion": "Sky position and parallax converted to this site's axes with the Sun at (26,582, 0, 68) ly. Distance is 1 / parallax. A star is placed only if its parallax is at least 5 times its error and its fit quality (RUWE) is at most 1.4; the others are left out, not guessed. Brightness at the star is worked out from the G magnitude and the distance, with no correction for dust. A star that is also in Hipparcos is shown once, from whichever catalog gives the smaller distance error, using Gaia's own table of matches.",
+      "frame": "ICRS right ascension and declination, epoch J2016.0; parallax in milliarcseconds",
+      "referenceDate": "2016.0",
+      "timeBasis": "as seen from Earth",
+      "notes": "Positions are for 2016.0. No color is held for these stars yet, so they are drawn white. The stars are chosen by how bright they look from Earth, so a faint star is held only if it is near and a far star only if it is powerful."
     }
   ]
 }
