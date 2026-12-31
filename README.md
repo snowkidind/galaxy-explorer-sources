@@ -1,7 +1,7 @@
 # Galaxy Explorer: data sources
 
 Every data source served at https://galaxy.snowsignals.io, with its licence and how it is used. This list is written from the site's own
-source records each time the data changes. Data version: `phase1-d75b9352`. The same list is on the site at
+source records each time the data changes. Data version: `phase1-a92eaeef`. The same list is on the site at
 https://galaxy.snowsignals.io/attribution, and as data in [sources.json](sources.json).
 
 ## If you hold rights in a source
@@ -65,7 +65,7 @@ The site earns nothing today: it has no advertising, no sales and no paid access
 | [APOGEE DR14 distances value-added catalog (SDSS-IV)](https://data.sdss.org/sas/dr14/apogee/vac/apogee-distances/) | SDSS Data Release 14, apogee_distances-DR14.fits and allStar-l31c.2.fits | SDSS data releases are in the public domain | Open | Star distances: the APOGEE DR14 distances catalog, Sloan Digital Sky Survey IV. Sky positions and near-infrared brightness: the Two Micron All Sky Survey. |
 | [Hipparcos, the New Reduction (van Leeuwen 2007)](https://gea.esac.esa.int/archive/) | ESA Gaia archive table public.hipparcos_newreduction; Astronomy & Astrophysics 474, 653 | CC BY-NC 3.0 IGO | Non-commercial | Star positions, distances and brightness: the Hipparcos catalog, new reduction (van Leeuwen 2007). Credit: ESA. |
 | [Gaia Data Release 3, stars within 300 light years](https://gea.esac.esa.int/archive/) | ESA Gaia archive table gaiadr3.gaia_source, parallax >= 10.87 mas; matched to Hipparcos with gaiadr3.hipparcos2_best_neighbour | CC BY-NC 3.0 IGO | Non-commercial | Star positions, distances and brightness: Gaia Data Release 3. Credit: ESA/Gaia/DPAC. |
-| [Gaia Data Release 3, stars brighter than magnitude 11](https://gea.esac.esa.int/archive/) | ESA Gaia archive table gaiadr3.gaia_source, phot_g_mean_mag < 13 and parallax_over_error >= 5; of that file, the stars brighter than magnitude 11 are held | CC BY-NC 3.0 IGO | Non-commercial | Star positions, distances and brightness: Gaia Data Release 3. Credit: ESA/Gaia/DPAC. |
+| [Gaia Data Release 3, stars brighter than magnitude 13](https://gea.esac.esa.int/archive/) | ESA Gaia archive table gaiadr3.gaia_source, phot_g_mean_mag < 13 and parallax_over_error >= 5 | CC BY-NC 3.0 IGO | Non-commercial | Star positions, distances and brightness: Gaia Data Release 3. Credit: ESA/Gaia/DPAC. |
 
 "Open" sources allow commercial use and redistribution. "Non-commercial" sources are served only while the site earns nothing.
 
@@ -392,7 +392,7 @@ The site earns nothing today: it has no advertising, no sales and no paid access
 - Fetched: 2026-12-28
 - SHA-256 of the original file: `d497c825b4efe59c63b0d9c65d39c481d35d501d95a5d4b548a5c427259f86de`
 
-### Gaia Data Release 3, stars brighter than magnitude 11
+### Gaia Data Release 3, stars brighter than magnitude 13
 
 - Id: `gaia-dr3-bright`
 - How it is used: Sky position and parallax converted to this site's axes with the Sun at (26,582, 0, 68) ly. Distance is 1 / parallax. A star is placed only if its parallax is at least 5 times its error and its fit quality (RUWE) is at most 1.4; the others are left out, not guessed. Brightness at the star is worked out from the G magnitude and the distance, with no correction for dust. A star that is also in Hipparcos is shown once, from whichever catalog gives the smaller distance error, using Gaia's own table of matches.

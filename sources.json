@@ -1,6 +1,6 @@
 {
   "site": "https://galaxy.snowsignals.io",
-  "dataVersion": "phase1-d75b9352",
+  "dataVersion": "phase1-a92eaeef",
   "sources": [
     {
       "id": "reid-2019",
@@ -840,8 +840,8 @@
     },
     {
       "id": "gaia-dr3-bright",
-      "name": "Gaia Data Release 3, stars brighter than magnitude 11",
-      "version": "ESA Gaia archive table gaiadr3.gaia_source, phot_g_mean_mag < 13 and parallax_over_error >= 5; of that file, the stars brighter than magnitude 11 are held",
+      "name": "Gaia Data Release 3, stars brighter than magnitude 13",
+      "version": "ESA Gaia archive table gaiadr3.gaia_source, phot_g_mean_mag < 13 and parallax_over_error >= 5",
       "url": "https://gea.esac.esa.int/archive/",
       "downloadDate": "2026-12-30",
       "fingerprint": "1748b07234af3d5b87f7f47361f35371fb16a11f66293ebe6abae2e717981f7f",
