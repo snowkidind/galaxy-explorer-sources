@@ -1,7 +1,7 @@
 # Galaxy Explorer: data sources
 
 Every data source served at https://galaxy.snowsignals.io, with its licence and how it is used. This list is written from the site's own
-source records each time the data changes. Data version: `phase1-afb1bcaf`. The same list is on the site at
+source records each time the data changes. Data version: `phase1-7aae793f`. The same list is on the site at
 https://galaxy.snowsignals.io/attribution, and as data in [sources.json](sources.json).
 
 ## If you hold rights in a source
@@ -58,6 +58,7 @@ The site earns nothing today: it has no advertising, no sales and no paid access
 | [The shape of the shell of the Local Bubble (Pelgrims et al. 2020, Modeling the magnetized Local Bubble from dust data)](https://doi.org/10.7910/DVN/RHPVNC) | Harvard Dataverse, doi:10.7910/DVN/RHPVNC, version 1.0 | CC0 1.0, as its page at Harvard Dataverse states. Kept in the non-commercial layer because the surface is drawn from the dust map of Lallement et al. 2019, which rests on European Space Agency Gaia data. | Non-commercial | The Local Bubble's shell: V. Pelgrims et al. 2020, A&A 636, A17, https://doi.org/10.7910/DVN/RHPVNC, from the dust map of Lallement et al. 2019. |
 | [HVS-Catalog: hypervelocity star candidates gathered from the literature (Zhang, Du & Deng)](https://zenodo.org/records/25747101) | v1.0.0, data version 2026-12-01 | Creative Commons Attribution 4.0 for the compiled catalog data, as its LICENSE-DATA file states. Kept in the non-commercial layer because many of the values rest on European Space Agency Gaia data. | Non-commercial | Hypervelocity star candidates: HVS-Catalog v1.0.0, Jian Zhang, Cuihua Du and Shunhong Deng, https://doi.org/10.5281/zenodo.25747101, CC BY 4.0. |
 | [The Young Stars in the Galactic Center (von Fellenberg et al. 2022), table 4: stars with determined orbital solutions](https://doi.org/10.3847/2041-8213/ac68ef) | ApJ Letters 932, L6; arXiv:2205.07595 | Creative Commons Attribution 4.0, as the journal's record for the article states | Open | Orbits of stars around Sagittarius A*: von Fellenberg et al. 2022, ApJ Letters 932, L6, https://doi.org/10.3847/2041-8213/ac68ef, CC BY 4.0. |
+| [ConstellationLines: lists of stars to connect to draw the constellations (Marc van der Sluys)](https://github.com/MarcvdSluys/ConstellationLines) | fetched 2026-12-31; doi:10.5281/zenodo.10397192 | Creative Commons Attribution 4.0 International, as the file's own header states. Shown with the non-commercial layer because the stars the lines join are placed from European Space Agency data. | Non-commercial | Constellation lines: Marc van der Sluys, ConstellationLines, https://github.com/MarcvdSluys/ConstellationLines, CC BY 4.0. |
 | [IAU Catalog of Star Names (Working Group on Star Names)](https://www.pas.rochester.edu/~emamajek/WGSN/IAU-CSN.txt) | IAU-CSN, last updated 2022-04-04 | Creative Commons Attribution, as the file states for IAU products | Open | Star names: the IAU Catalog of Star Names, IAU Working Group on Star Names. |
 | [APOGEE DR14 distances value-added catalog (SDSS-IV)](https://data.sdss.org/sas/dr14/apogee/vac/apogee-distances/) | SDSS Data Release 14, apogee_distances-DR14.fits and allStar-l31c.2.fits | SDSS data releases are in the public domain | Open | Star distances: the APOGEE DR14 distances catalog, Sloan Digital Sky Survey IV. Sky positions and near-infrared brightness: the Two Micron All Sky Survey. |
 | [Hipparcos, the New Reduction (van Leeuwen 2007)](https://gea.esac.esa.int/archive/) | ESA Gaia archive table public.hipparcos_newreduction; Astronomy & Astrophysics 474, 653 | CC BY-NC 3.0 IGO | Non-commercial | Star positions, distances and brightness: the Hipparcos catalog, new reduction (van Leeuwen 2007). Credit: ESA. |
@@ -336,6 +337,14 @@ The site earns nothing today: it has no advertising, no sales and no paid access
 - Notes: The table was read from a web rendering of the paper, not from the journal's own file, and has not been checked row by row against it. Which end of each orbit is nearer to us rests on the usual convention for these angles.
 - Fetched: 2026-12-29
 - SHA-256 of the original file: `72febe692797d472a9910369de1e40afdba3094b7aa9bf4092c9025ddac9a64f`
+
+### ConstellationLines: lists of stars to connect to draw the constellations (Marc van der Sluys)
+
+- Id: `van-der-sluys-lines`
+- How it is used: The file names each star by its number in the Bright Star Catalogue (Hoffleit & Warren 1991, fetched from the Harvard-Smithsonian Telescope Data Center copy). Each is found among the Hipparcos and Gaia stars held here as the star within 0.08 degrees of the catalogue's position whose brightness is nearest. Lines are drawn between the stars' measured places. A star not held here is left out and the line is broken there.
+- Notes: The figures are the file's author's own. The International Astronomical Union defines the constellations' regions and names, not their figures.
+- Fetched: 2026-12-30
+- SHA-256 of the original file: `48c433f892e9cf8e73e79f49735b62a6f65fc0fe240e12f31d592692c07fd0ab`
 
 ### IAU Catalog of Star Names (Working Group on Star Names)
 

@@ -1,6 +1,6 @@
 {
   "site": "https://galaxy.snowsignals.io",
-  "dataVersion": "phase1-afb1bcaf",
+  "dataVersion": "phase1-7aae793f",
   "sources": [
     {
       "id": "reid-2019",
@@ -707,6 +707,27 @@
       "referenceDate": null,
       "timeBasis": "as seen from Earth",
       "notes": "The table was read from a web rendering of the paper, not from the journal's own file, and has not been checked row by row against it. Which end of each orbit is nearer to us rests on the usual convention for these angles."
+    },
+    {
+      "id": "van-der-sluys-lines",
+      "name": "ConstellationLines: lists of stars to connect to draw the constellations (Marc van der Sluys)",
+      "version": "fetched 2026-12-31; doi:10.5281/zenodo.10397192",
+      "url": "https://github.com/MarcvdSluys/ConstellationLines",
+      "downloadDate": "2026-12-30",
+      "fingerprint": "48c433f892e9cf8e73e79f49735b62a6f65fc0fe240e12f31d592692c07fd0ab",
+      "license": "Creative Commons Attribution 4.0 International, as the file's own header states. Shown with the non-commercial layer because the stars the lines join are placed from European Space Agency data.",
+      "creditLine": "Constellation lines: Marc van der Sluys, ConstellationLines, https://github.com/MarcvdSluys/ConstellationLines, CC BY 4.0.",
+      "layer": "noncommercial",
+      "esaInput": "derived",
+      "builtFrom": [
+        "hipparcos-2007",
+        "gaia-dr3-nearby"
+      ],
+      "conversion": "The file names each star by its number in the Bright Star Catalogue (Hoffleit & Warren 1991, fetched from the Harvard-Smithsonian Telescope Data Center copy). Each is found among the Hipparcos and Gaia stars held here as the star within 0.08 degrees of the catalogue's position whose brightness is nearest. Lines are drawn between the stars' measured places. A star not held here is left out and the line is broken there.",
+      "frame": "Star numbers of the Bright Star Catalogue, 5th revised edition",
+      "referenceDate": null,
+      "timeBasis": "as seen from Earth",
+      "notes": "The figures are the file's author's own. The International Astronomical Union defines the constellations' regions and names, not their figures."
     },
     {
       "id": "iau-star-names",
