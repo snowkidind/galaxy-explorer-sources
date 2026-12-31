@@ -1,6 +1,6 @@
 {
   "site": "https://galaxy.snowsignals.io",
-  "dataVersion": "phase1-d013774f",
+  "dataVersion": "phase1-8ae52fa7",
   "sources": [
     {
       "id": "reid-2019",
@@ -129,6 +129,24 @@
       "notes": "No file is held. The fit is of the speeds of red giant stars. Drawn as lines along circles, each the distance covered in ten million years; the places of the dots and the lift by the gas's warp are ours. Inside 5 kpc the paper gives no fit, and nothing is drawn."
     },
     {
+      "id": "yeung-2024",
+      "name": "Yeung et al. 2024, The SRG/eROSITA diffuse soft X-ray background. I. The local hot bubble in the western Galactic hemisphere",
+      "version": "Astronomy & Astrophysics 690, A399 (arXiv:2410.23345)",
+      "url": "https://arxiv.org/abs/2410.23345",
+      "downloadDate": null,
+      "fingerprint": null,
+      "license": "Published values, used with citation; the paper is CC BY 4.0",
+      "creditLine": "Temperature of the gas in the Local Bubble: Yeung et al. 2024, A&A 690, A399 (SRG/eROSITA).",
+      "layer": "noncommercial",
+      "esaInput": "derived",
+      "builtFrom": [],
+      "conversion": "The paper's fitted model of temperature by direction (Table B.1): kT = 0.104 keV, leaning by 0.030 keV toward galactic longitude 291.1 and latitude -26.5 degrees. One keV of kT is 11.6 million kelvin. Drawn as the color of the Local Bubble cage, only for longitudes 180 to 360 and latitudes more than 30 degrees from the plane, where the fit was made.",
+      "frame": "Galactic longitude and latitude, from the Sun",
+      "referenceDate": null,
+      "timeBasis": "not applicable",
+      "notes": "No file is held: the telescope's own tables and maps are not used, as no licence for them was found. The fit is a crude one by the paper's own account. The color scale is ours. The paper's fits use the Planck dust map, from an ESA mission, so this is kept in the non-commercial layer, where the cage it colors already is (Claude, 2026-12-31)."
+    },
+    {
       "id": "di-teodoro-2018",
       "name": "Di Teodoro et al. 2018, Blowing in the Milky Way wind: neutral hydrogen clouds tracing the Galactic nuclear outflow",
       "version": "The Astrophysical Journal 855, 33 (arXiv:1802.02152)",
@@ -190,11 +208,11 @@
       "downloadDate": null,
       "fingerprint": null,
       "license": "Published values, used with citation",
-      "creditLine": "Disks of atomic and molecular hydrogen: McMillan 2017, MNRAS 465, 76.",
+      "creditLine": "Disks of atomic and molecular hydrogen, and the mass of the stars and gas: McMillan 2017, MNRAS 465, 76.",
       "layer": "open",
       "esaInput": "none",
       "builtFrom": [],
-      "conversion": "His two gas disks (equation 4, Table 1): surface density falling outward with a hole at the center, in a layer shaped as sech squared with height. Lengths are rescaled from his Sun-center distance of 8.33 kpc to ours of 8.15. For atomic hydrogen his constant thickness is replaced by the Kalberla & Dedes flare, and both disks follow the Levine warp: that combination is ours.",
+      "conversion": "His two gas disks (equation 4, Table 1): surface density falling outward with a hole at the center, in a layer shaped as sech squared with height. Lengths are rescaled from his Sun-center distance of 8.33 kpc to ours of 8.15. For atomic hydrogen his constant thickness is replaced by the Kalberla & Dedes flare, and both disks follow the Levine warp: that combination is ours. For the Currents layer, the speed the visible matter alone would give: his best-fitting thin and thick disks of stars (896 and 183 solar masses per square parsec at the center, scale lengths 2.50 and 3.02 kpc, Table 3) by the formula for a thin exponential disk, with his bulge (9.23 thousand million solar masses) and the gas inside the orbit taken as gathered at the center, and his dark halo left out. The star disks are not rescaled from his Sun-center distance of 8.21 kpc. That working is ours.",
       "frame": "Galactocentric; kiloparsecs",
       "referenceDate": null,
       "timeBasis": "not applicable",

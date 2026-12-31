@@ -1,7 +1,7 @@
 # Galaxy Explorer: data sources
 
 Every data source served at https://galaxy.snowsignals.io, with its licence and how it is used. This list is written from the site's own
-source records each time the data changes. Data version: `phase1-d013774f`. The same list is on the site at
+source records each time the data changes. Data version: `phase1-8ae52fa7`. The same list is on the site at
 https://galaxy.snowsignals.io/attribution, and as data in [sources.json](sources.json).
 
 ## If you hold rights in a source
@@ -26,10 +26,11 @@ The site earns nothing today: it has no advertising, no sales and no paid access
 | [Miller & Bregman 2016, The Interaction of the Fermi Bubbles with the Milky Way's Hot Gas Halo](https://arxiv.org/abs/1607.04906) | The Astrophysical Journal 829, 9 (arXiv:1607.04906) | Published values, used with citation | Open | Shape of the Fermi bubbles: Miller & Bregman 2016, ApJ 829, 9. Discovered by Su, Slatyer & Finkbeiner 2010 with the Fermi Gamma-ray Space Telescope. |
 | [Predehl et al. 2020, Detection of large-scale X-ray bubbles in the Milky Way halo](https://arxiv.org/abs/2012.05840) | Nature 588, 227 (arXiv:2012.05840) | Published values, used with citation | Open | Shape of the eROSITA bubbles: Predehl et al. 2020, Nature 588, 227. |
 | [Eilers, Hogg, Rix & Ness 2019, The Circular Velocity Curve of the Milky Way from 5 to 25 kpc](https://arxiv.org/abs/1810.09466) | The Astrophysical Journal 871, 120 (arXiv:1810.09466) | Published values, used with citation | Open | Speed of rotation of the disk: Eilers, Hogg, Rix & Ness 2019, ApJ 871, 120. |
+| [Yeung et al. 2024, The SRG/eROSITA diffuse soft X-ray background. I. The local hot bubble in the western Galactic hemisphere](https://arxiv.org/abs/2410.23345) | Astronomy & Astrophysics 690, A399 (arXiv:2410.23345) | Published values, used with citation; the paper is CC BY 4.0 | Non-commercial | Temperature of the gas in the Local Bubble: Yeung et al. 2024, A&A 690, A399 (SRG/eROSITA). |
 | [Di Teodoro et al. 2018, Blowing in the Milky Way wind: neutral hydrogen clouds tracing the Galactic nuclear outflow](https://arxiv.org/abs/1802.02152) | The Astrophysical Journal 855, 33 (arXiv:1802.02152) | Published values, used with citation | Open | Wind from the galactic center: Di Teodoro et al. 2018, ApJ 855, 33; McClure-Griffiths et al. 2013. |
 | [Heywood et al. 2019, Inflation of 430-parsec bipolar radio bubbles in the Galactic Centre by an energetic event](https://arxiv.org/abs/1909.05534) | Nature 573, 235 (arXiv:1909.05534) | Published values, used with citation | Open | Radio bubbles at the galactic center: Heywood et al. 2019, Nature 573, 235 (MeerKAT). |
 | [Lockman et al. 2008, The Smith Cloud: A High-Velocity Cloud Colliding with the Milky Way](https://arxiv.org/abs/0804.4155) | The Astrophysical Journal Letters 679, L21 (arXiv:0804.4155) | Published values, used with citation | Open | The Smith Cloud: Lockman et al. 2008, ApJ 679, L21 (Green Bank Telescope). |
-| [McMillan 2017, The mass distribution and gravitational potential of the Milky Way](https://arxiv.org/abs/1608.00971) | Monthly Notices of the Royal Astronomical Society 465, 76 (arXiv:1608.00971) | Published values, used with citation | Open | Disks of atomic and molecular hydrogen: McMillan 2017, MNRAS 465, 76. |
+| [McMillan 2017, The mass distribution and gravitational potential of the Milky Way](https://arxiv.org/abs/1608.00971) | Monthly Notices of the Royal Astronomical Society 465, 76 (arXiv:1608.00971) | Published values, used with citation | Open | Disks of atomic and molecular hydrogen, and the mass of the stars and gas: McMillan 2017, MNRAS 465, 76. |
 | [Kalberla & Dedes 2008, Global properties of the H I distribution in the outer Milky Way](https://arxiv.org/abs/0804.4831) | Astronomy & Astrophysics 487, 951 (arXiv:0804.4831) | Published values, used with citation | Open | Thickening of the gas layer outward: Kalberla & Dedes 2008, A&A 487, 951. |
 | [Levine, Blitz & Heiles 2006, The Vertical Structure of the Outer Milky Way H I Disk](https://arxiv.org/abs/astro-ph/0601697) | The Astrophysical Journal 643, 881 (arXiv:astro-ph/0601697) | Published values, used with citation | Open | The warp of the gas disk: Levine, Blitz & Heiles 2006, ApJ 643, 881. |
 | [Misiriotis et al. 2006, The distribution of the ISM in the Milky Way: A three-dimensional large-scale model](https://arxiv.org/abs/astro-ph/0607638) | Astronomy & Astrophysics 459, 113 (arXiv:astro-ph/0607638) | Published values, used with citation | Open | The dust disk: Misiriotis et al. 2006, A&A 459, 113 (fitted to COBE maps). |
@@ -112,6 +113,12 @@ The site earns nothing today: it has no advertising, no sales and no paid access
 - How it is used: Speed of a circular orbit = 229.0 km/s at the Sun's distance from the center, falling by 1.7 km/s for each kiloparsec outward, used from 5 to 25 kpc. The Sun's distance is taken as ours, 8.15 kpc; the paper's own is not rescaled to it.
 - Notes: No file is held. The fit is of the speeds of red giant stars. Drawn as lines along circles, each the distance covered in ten million years; the places of the dots and the lift by the gas's warp are ours. Inside 5 kpc the paper gives no fit, and nothing is drawn.
 
+### Yeung et al. 2024, The SRG/eROSITA diffuse soft X-ray background. I. The local hot bubble in the western Galactic hemisphere
+
+- Id: `yeung-2024`
+- How it is used: The paper's fitted model of temperature by direction (Table B.1): kT = 0.104 keV, leaning by 0.030 keV toward galactic longitude 291.1 and latitude -26.5 degrees. One keV of kT is 11.6 million kelvin. Drawn as the color of the Local Bubble cage, only for longitudes 180 to 360 and latitudes more than 30 degrees from the plane, where the fit was made.
+- Notes: No file is held: the telescope's own tables and maps are not used, as no licence for them was found. The fit is a crude one by the paper's own account. The color scale is ours. The paper's fits use the Planck dust map, from an ESA mission, so this is kept in the non-commercial layer, where the cage it colors already is (Claude, 2026-12-31).
+
 ### Di Teodoro et al. 2018, Blowing in the Milky Way wind: neutral hydrogen clouds tracing the Galactic nuclear outflow
 
 - Id: `di-teodoro-2018`
@@ -133,7 +140,7 @@ The site earns nothing today: it has no advertising, no sales and no paid access
 ### McMillan 2017, The mass distribution and gravitational potential of the Milky Way
 
 - Id: `mcmillan-2017`
-- How it is used: His two gas disks (equation 4, Table 1): surface density falling outward with a hole at the center, in a layer shaped as sech squared with height. Lengths are rescaled from his Sun-center distance of 8.33 kpc to ours of 8.15. For atomic hydrogen his constant thickness is replaced by the Kalberla & Dedes flare, and both disks follow the Levine warp: that combination is ours.
+- How it is used: His two gas disks (equation 4, Table 1): surface density falling outward with a hole at the center, in a layer shaped as sech squared with height. Lengths are rescaled from his Sun-center distance of 8.33 kpc to ours of 8.15. For atomic hydrogen his constant thickness is replaced by the Kalberla & Dedes flare, and both disks follow the Levine warp: that combination is ours. For the Currents layer, the speed the visible matter alone would give: his best-fitting thin and thick disks of stars (896 and 183 solar masses per square parsec at the center, scale lengths 2.50 and 3.02 kpc, Table 3) by the formula for a thin exponential disk, with his bulge (9.23 thousand million solar masses) and the gas inside the orbit taken as gathered at the center, and his dark halo left out. The star disks are not rescaled from his Sun-center distance of 8.21 kpc. That working is ours.
 - Notes: No file is held. Smooth averages around the galaxy: no cloud, arm or gap. His atomic disk is itself a smoothed version of Kalberla & Dedes 2008.
 
 ### Kalberla & Dedes 2008, Global properties of the H I distribution in the outer Milky Way
