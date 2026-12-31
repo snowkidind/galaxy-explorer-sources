@@ -1,6 +1,6 @@
 {
   "site": "https://galaxy.snowsignals.io",
-  "dataVersion": "phase1-0f6e8fc8",
+  "dataVersion": "phase1-d013774f",
   "sources": [
     {
       "id": "reid-2019",
@@ -109,6 +109,24 @@
       "referenceDate": null,
       "timeBasis": "not applicable",
       "notes": "No file is held. The shape assumes the X-ray arcs stand on the galactic center. For the northern arc that is disputed: several studies place the North Polar Spur a few hundred light years from the Sun. Shown as proposed."
+    },
+    {
+      "id": "eilers-2019",
+      "name": "Eilers, Hogg, Rix & Ness 2019, The Circular Velocity Curve of the Milky Way from 5 to 25 kpc",
+      "version": "The Astrophysical Journal 871, 120 (arXiv:1810.09466)",
+      "url": "https://arxiv.org/abs/1810.09466",
+      "downloadDate": null,
+      "fingerprint": null,
+      "license": "Published values, used with citation",
+      "creditLine": "Speed of rotation of the disk: Eilers, Hogg, Rix & Ness 2019, ApJ 871, 120.",
+      "layer": "open",
+      "esaInput": "none",
+      "builtFrom": [],
+      "conversion": "Speed of a circular orbit = 229.0 km/s at the Sun's distance from the center, falling by 1.7 km/s for each kiloparsec outward, used from 5 to 25 kpc. The Sun's distance is taken as ours, 8.15 kpc; the paper's own is not rescaled to it.",
+      "frame": "Galactocentric; kiloparsecs and km/s",
+      "referenceDate": null,
+      "timeBasis": "not applicable",
+      "notes": "No file is held. The fit is of the speeds of red giant stars. Drawn as lines along circles, each the distance covered in ten million years; the places of the dots and the lift by the gas's warp are ours. Inside 5 kpc the paper gives no fit, and nothing is drawn."
     },
     {
       "id": "di-teodoro-2018",

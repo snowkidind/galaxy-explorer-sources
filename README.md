@@ -1,7 +1,7 @@
 # Galaxy Explorer: data sources
 
 Every data source served at https://galaxy.snowsignals.io, with its licence and how it is used. This list is written from the site's own
-source records each time the data changes. Data version: `phase1-0f6e8fc8`. The same list is on the site at
+source records each time the data changes. Data version: `phase1-d013774f`. The same list is on the site at
 https://galaxy.snowsignals.io/attribution, and as data in [sources.json](sources.json).
 
 ## If you hold rights in a source
@@ -25,6 +25,7 @@ The site earns nothing today: it has no advertising, no sales and no paid access
 | [Deason, Belokurov & Evans 2011, The Milky Way stellar halo out to 40 kpc](https://arxiv.org/abs/1104.3220) | Monthly Notices of the Royal Astronomical Society 416, 2903 (arXiv:1104.3220) | Published values, used with citation | Open | Shape of the stellar halo: Deason, Belokurov & Evans 2011, MNRAS 416, 2903. |
 | [Miller & Bregman 2016, The Interaction of the Fermi Bubbles with the Milky Way's Hot Gas Halo](https://arxiv.org/abs/1607.04906) | The Astrophysical Journal 829, 9 (arXiv:1607.04906) | Published values, used with citation | Open | Shape of the Fermi bubbles: Miller & Bregman 2016, ApJ 829, 9. Discovered by Su, Slatyer & Finkbeiner 2010 with the Fermi Gamma-ray Space Telescope. |
 | [Predehl et al. 2020, Detection of large-scale X-ray bubbles in the Milky Way halo](https://arxiv.org/abs/2012.05840) | Nature 588, 227 (arXiv:2012.05840) | Published values, used with citation | Open | Shape of the eROSITA bubbles: Predehl et al. 2020, Nature 588, 227. |
+| [Eilers, Hogg, Rix & Ness 2019, The Circular Velocity Curve of the Milky Way from 5 to 25 kpc](https://arxiv.org/abs/1810.09466) | The Astrophysical Journal 871, 120 (arXiv:1810.09466) | Published values, used with citation | Open | Speed of rotation of the disk: Eilers, Hogg, Rix & Ness 2019, ApJ 871, 120. |
 | [Di Teodoro et al. 2018, Blowing in the Milky Way wind: neutral hydrogen clouds tracing the Galactic nuclear outflow](https://arxiv.org/abs/1802.02152) | The Astrophysical Journal 855, 33 (arXiv:1802.02152) | Published values, used with citation | Open | Wind from the galactic center: Di Teodoro et al. 2018, ApJ 855, 33; McClure-Griffiths et al. 2013. |
 | [Heywood et al. 2019, Inflation of 430-parsec bipolar radio bubbles in the Galactic Centre by an energetic event](https://arxiv.org/abs/1909.05534) | Nature 573, 235 (arXiv:1909.05534) | Published values, used with citation | Open | Radio bubbles at the galactic center: Heywood et al. 2019, Nature 573, 235 (MeerKAT). |
 | [Lockman et al. 2008, The Smith Cloud: A High-Velocity Cloud Colliding with the Milky Way](https://arxiv.org/abs/0804.4155) | The Astrophysical Journal Letters 679, L21 (arXiv:0804.4155) | Published values, used with citation | Open | The Smith Cloud: Lockman et al. 2008, ApJ 679, L21 (Green Bank Telescope). |
@@ -104,6 +105,12 @@ The site earns nothing today: it has no advertising, no sales and no paid access
 - Id: `predehl-2020`
 - How it is used: Shells of outer radius 7 kpc centered 7 kpc above and below the center; the southern one 4.9 kpc in half-width. The paper states no Sun-center distance for the model, so nothing is rescaled.
 - Notes: No file is held. The shape assumes the X-ray arcs stand on the galactic center. For the northern arc that is disputed: several studies place the North Polar Spur a few hundred light years from the Sun. Shown as proposed.
+
+### Eilers, Hogg, Rix & Ness 2019, The Circular Velocity Curve of the Milky Way from 5 to 25 kpc
+
+- Id: `eilers-2019`
+- How it is used: Speed of a circular orbit = 229.0 km/s at the Sun's distance from the center, falling by 1.7 km/s for each kiloparsec outward, used from 5 to 25 kpc. The Sun's distance is taken as ours, 8.15 kpc; the paper's own is not rescaled to it.
+- Notes: No file is held. The fit is of the speeds of red giant stars. Drawn as lines along circles, each the distance covered in ten million years; the places of the dots and the lift by the gas's warp are ours. Inside 5 kpc the paper gives no fit, and nothing is drawn.
 
 ### Di Teodoro et al. 2018, Blowing in the Milky Way wind: neutral hydrogen clouds tracing the Galactic nuclear outflow
 
