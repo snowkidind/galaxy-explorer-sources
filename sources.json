@@ -1,6 +1,6 @@
 {
   "site": "https://galaxy.snowsignals.io",
-  "dataVersion": "phase1-c87e32d3",
+  "dataVersion": "phase1-afb1bcaf",
   "sources": [
     {
       "id": "reid-2019",
@@ -581,6 +581,24 @@
       "referenceDate": null,
       "timeBasis": "as seen from Earth",
       "notes": "Found by gravitational microlensing in Gaia's own measurements. The values were read from the text of the paper and have not been checked digit by digit against its tables."
+    },
+    {
+      "id": "mcconnachie-2012",
+      "name": "The observed properties of dwarf galaxies in and around the Local Group (McConnachie 2012)",
+      "version": "Astronomical Journal 144, 4; tables 1 to 3",
+      "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/community/nearby/",
+      "downloadDate": "2026-12-30",
+      "fingerprint": "20a8e32756b44e58302a93109f2b9794e18332a7a14dd6204772314f919ef57d",
+      "license": "No licence is stated; the catalog's page asks that the paper be cited. A position, a distance and a brightness are taken for each of 17 galaxies. Held on the owner's decision of 2026-12-30 that sources are published and taken out if their holder objects.",
+      "creditLine": "Satellite galaxies: McConnachie, A. W. 2012, Astronomical Journal 144, 4.",
+      "layer": "noncommercial",
+      "esaInput": "none",
+      "builtFrom": [],
+      "conversion": "The 17 galaxies the paper puts within 110 kiloparsecs of the galactic center, each placed from its right ascension, declination and distance. Canis Major is left out: the paper itself doubts that it is a galaxy. Entered by hand.",
+      "frame": "Equatorial right ascension and declination in degrees (J2000); distance in kiloparsecs",
+      "referenceDate": null,
+      "timeBasis": "as seen from Earth",
+      "notes": "Each galaxy is one dot at its center. Satellites found since 2012 are not here. The values were read from a text copy of the paper's tables and have not been checked digit by digit against the printed pages."
     },
     {
       "id": "galstreams",
