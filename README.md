@@ -1,7 +1,7 @@
 # Galaxy Explorer: data sources
 
 Every data source served at https://galaxy.snowsignals.io, with its licence and how it is used. This list is written from the site's own
-source records each time the data changes. Data version: `phase1-cd63cc82`. The same list is on the site at
+source records each time the data changes. Data version: `phase1-c87e32d3`. The same list is on the site at
 https://galaxy.snowsignals.io/attribution, and as data in [sources.json](sources.json).
 
 ## If you hold rights in a source
@@ -48,6 +48,9 @@ The site earns nothing today: it has no advertising, no sales and no paid access
 | [Catalog of Parameters for Milky Way Globular Clusters (Harris 1996, 2010 edition)](https://physics.mcmaster.ca/~harris/mwgc.dat) | December 2010 edition | The file's own terms: a third party who supplies the catalog to others must refer to the original source, the McMaster website, and must do so without charge of any fee. Served here only while the site earns nothing. | Non-commercial | Globular clusters: W. E. Harris 1996, AJ 112, 1487, 2010 edition, https://physics.mcmaster.ca/~harris/mwgc.dat (McMaster University). |
 | [The Extrasolar Planets Encyclopaedia (exoplanet.eu)](https://exoplanet.eu/) | queried 2026-12-30 | Creative Commons Attribution 4.0 International, as the site's readme states. Kept in the non-commercial layer because many of the star distances it gathers rest on European Space Agency Gaia data. | Non-commercial | Stars with planets: The Extrasolar Planets Encyclopaedia, https://exoplanet.eu (Observatoire de Paris), CC BY 4.0. |
 | [Catalogues of Galactic high-mass and low-mass X-ray binaries (Fortin et al. 2023, 2024)](https://binary-revolution.github.io/) | HMXB v2024-08; LMXB as of 2026-12-30 | The two articles are Creative Commons Attribution 4.0; the catalogues' website states Attribution-ShareAlike 4.0. Kept in the non-commercial layer because most distances are from European Space Agency Gaia data. | Non-commercial | X-ray binaries: Fortin et al. 2023 and 2024, Astronomy & Astrophysics, https://binary-revolution.github.io. |
+| [Gaia Data Release 4: black hole candidates from two-body orbits (table gaiadr4.bh_two_body_orbit)](https://gea.esac.esa.int/archive/) | Gaia DR4, queried 2026-12-31 | Creative Commons Attribution-NonCommercial 3.0 IGO, the licence the European Space Agency gives for Gaia data (https://www.cosmos.esa.int/web/gaia-users/license). Served here only while the site earns nothing. | Non-commercial | Dormant black holes: ESA/Gaia/DPAC, Gaia Data Release 4, https://www.cosmos.esa.int/gaia, CC BY-NC 3.0 IGO. |
+| [OGLE-2011-BLG-0462: an isolated stellar-mass black hole (Sahu et al. 2025)](https://arxiv.org/abs/2503.07820) | arXiv:2503.07820 | The paper is on arXiv under arXiv's non-exclusive licence to distribute, which grants readers no reuse. Four numbers are taken from it: a position, a distance and a mass. Held on the owner's decision of 2026-12-30 that sources are published and taken out if their holder objects. | Non-commercial | Isolated black hole OGLE-2011-BLG-0462: Sahu et al. 2025, arXiv:2503.07820. |
+| [Izanamisia (GaiaDR4-ULENS-0826): an isolated black hole from Gaia DR4 microlensing](https://arxiv.org/abs/2612.06217) | arXiv:2612.06217 | Creative Commons Attribution 4.0, as the paper's arXiv record states. Kept in the non-commercial layer because it rests on European Space Agency Gaia data. | Non-commercial | Isolated black hole Izanamisia: arXiv:2612.06217, CC BY 4.0; ESA/Gaia/DPAC. |
 | [galstreams: a library of Milky Way stellar stream footprints and tracks (Mateu 2023)](https://github.com/cmateu/galstreams) | main branch, fetched 2026-12-30 | BSD 3-Clause License, copyright (c) 2017 Cecilia Mateu: redistribution and use permitted with the copyright notice kept. Kept in the non-commercial layer because some tracks rest on European Space Agency Gaia data. | Non-commercial | Stellar streams: galstreams, C. Mateu 2023, MNRAS, https://github.com/cmateu/galstreams, copyright (c) 2017 Cecilia Mateu, BSD 3-Clause; each track is from the paper named with it. |
 | [Best fit model of the Radcliffe Wave (Konietzka et al. 2024, The Radcliffe Wave is oscillating)](https://doi.org/10.7910/DVN/F98QHY) | Harvard Dataverse, doi:10.7910/DVN/F98QHY | CC0 1.0, as its page at Harvard Dataverse states. Kept in the non-commercial layer because the model rests on cloud distances from European Space Agency Gaia data. | Non-commercial | The Radcliffe Wave: Konietzka et al. 2024, Nature, best fit model, https://doi.org/10.7910/DVN/F98QHY; discovered by Alves et al. 2020. |
 | [Improving the open cluster census. III. Using cluster masses, radii, and dynamics to create a cleaned OC sample (Hunt & Reffert 2024)](https://doi.org/10.1051/0004-6361/202348662) | VizieR J/A+A/686/A42, table clusters | The paper is published under Creative Commons Attribution 4.0. The table was taken from a VizieR mirror; VizieR's terms, as archived on 2025-12-18, read: "Tabular data, spectra or images coming from A&A (J/A+A) are free for a scientific usage." Kept in the non-commercial layer: the clusters are found and measured in European Space Agency Gaia data. | Non-commercial | Open clusters: E. L. Hunt & S. Reffert 2024, A&A 686, A42, table J/A+A/686/A42 at CDS/VizieR; from ESA Gaia DR3 (ESA/Gaia/DPAC). |
@@ -248,10 +251,34 @@ The site earns nothing today: it has no advertising, no sales and no paid access
 ### Catalogues of Galactic high-mass and low-mass X-ray binaries (Fortin et al. 2023, 2024)
 
 - Id: `fortin-xrb`
-- How it is used: Each binary that has a distance placed from right ascension, declination and that distance. For the low-mass catalogue the distance is its merged value. Binaries beyond the map are left out.
+- How it is used: Each binary that has a distance placed from right ascension, declination and that distance. For the low-mass catalogue the distance is its merged value. Binaries beyond the map are left out. What the compact object is comes from the catalogues' own column: a neutron star where it says so; a black hole where it says so, shown as a candidate where the low-mass catalogue flags the type as resting on the look of the X-rays or on a model; not known where the column is empty, doubtful or gives two kinds. One reading is ours: an empty column with a compact object of five solar masses or more is shown as a black hole, which is how Cyg X-1 is marked.
 - Notes: Held on the owner's decision of 2026-12-30 that sources are published and taken out if their holder objects. Many distances are uncertain by a fifth or more.
 - Fetched: 2026-12-29
 - SHA-256 of the original file: `33b304205b9d4b9a08801e833f98183111bd7893b0b55b4c8f0d4c2f094d1fcc`
+
+### Gaia Data Release 4: black hole candidates from two-body orbits (table gaiadr4.bh_two_body_orbit)
+
+- Id: `gaia-dr4-bh`
+- How it is used: Of the table's 126 rows, the 26 with confidence level 1, which the release calls solid. Each is placed from its right ascension, declination and a distance of 1,000 over the parallax in milliarcseconds, with no correction to the parallax. The unseen companion's mass is the table's m2 with its lower and upper values.
+- Notes: These are binaries in which a visible star goes round something heavy that gives off no light; no gas falls in, so there are no X-rays. The release itself calls them candidates.
+- Fetched: 2026-12-30
+- SHA-256 of the original file: `dd36835723db13cf0ea449826049f36934e47953bd67807ab2cd45c4304e747b`
+
+### OGLE-2011-BLG-0462: an isolated stellar-mass black hole (Sahu et al. 2025)
+
+- Id: `sahu-2025`
+- How it is used: One object, placed from the right ascension, declination and distance the paper gives. Entered by hand.
+- Notes: Found by gravitational microlensing: it passed in front of a far star and bent its light. The values were read from the text of the paper and have not been checked digit by digit against its tables.
+- Fetched: 2026-12-30
+- SHA-256 of the original file: `345ee23e578ff0fe562a45d87f9f52b73e3d34dac372b5ee2df22717e053adc3`
+
+### Izanamisia (GaiaDR4-ULENS-0826): an isolated black hole from Gaia DR4 microlensing
+
+- Id: `gaia-dr4-ulens`
+- How it is used: One object, placed from the right ascension, declination and distance the paper gives. Entered by hand.
+- Notes: Found by gravitational microlensing in Gaia's own measurements. The values were read from the text of the paper and have not been checked digit by digit against its tables.
+- Fetched: 2026-12-30
+- SHA-256 of the original file: `345ee23e578ff0fe562a45d87f9f52b73e3d34dac372b5ee2df22717e053adc3`
 
 ### galstreams: a library of Milky Way stellar stream footprints and tracks (Mateu 2023)
 
