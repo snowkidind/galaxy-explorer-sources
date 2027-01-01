@@ -1,6 +1,6 @@
 {
   "site": "https://galaxy.snowsignals.io",
-  "dataVersion": "phase1-a92eaeef",
+  "dataVersion": "phase1-ffd098fa",
   "sources": [
     {
       "id": "reid-2019",
@@ -190,15 +190,35 @@
       "downloadDate": null,
       "fingerprint": null,
       "license": "Published values, used with citation",
-      "creditLine": "The Smith Cloud: Lockman et al. 2008, ApJ 679, L21 (Green Bank Telescope).",
+      "creditLine": "The Smith Cloud's distance and fall: Lockman et al. 2008, ApJ 679, L21 (Green Bank Telescope).",
       "layer": "open",
       "esaInput": "none",
       "builtFrom": [],
-      "conversion": "Placed from its direction on the sky (longitude 39, latitude -13 degrees) and its distance from the Sun, 12.4 kpc. A distance measured from the Sun is not rescaled.",
+      "conversion": "The cloud's distance from the Sun, 12.4 kpc, is used as published. A distance measured from the Sun is not rescaled.",
       "frame": "Galactocentric; kiloparsecs",
       "referenceDate": null,
       "timeBasis": "not applicable",
-      "notes": "No file is held. The distance, give or take 1.3 kpc, comes from the cloud's speed and a rotation model. Drawn as a ball; its real shape is long and narrow, and its direction in space is not held."
+      "notes": "No file is held. The distance, give or take 1.3 kpc, comes from the cloud's speed and a rotation model. The cloud's shape is from HI4PI."
+    },
+    {
+      "id": "hi4pi-2016",
+      "name": "HI4PI: a full-sky survey of hydrogen based on EBHIS and GASS (HI4PI Collaboration 2016), low-resolution image cube",
+      "version": "Astronomy & Astrophysics 594, A116; the cube is doi:10.5281/zenodo.5500447",
+      "url": "https://zenodo.org/records/5500447",
+      "downloadDate": "2026-12-31",
+      "fingerprint": "61ade44866d9e7fe75ea0de9e1d3574caa586e1cad572c10a884876a95933ebd",
+      "license": "Creative Commons Attribution 4.0 International, as the Zenodo record states.",
+      "creditLine": "The Smith Cloud's shape: HI4PI Collaboration 2016, A&A 594, A116 (Effelsberg and Parkes radio telescopes), low-resolution cube doi:10.5281/zenodo.5500447, CC BY 4.0. Its distance: Lockman et al. 2008, ApJ 679, L21.",
+      "layer": "open",
+      "esaInput": "none",
+      "builtFrom": [
+        "lockman-2008"
+      ],
+      "conversion": "The brightness of hydrogen's 21 cm line is added up over the channels from 90 to 145 km/s, for galactic longitudes 35.5 to 50 and latitudes -25 to -10.5 degrees. Pixels under 8 percent of the brightest are left out. Every pixel is set at 12.4 kpc from the Sun. tools/buildSmithCloud.ts does this and writes src/core/smithCloudMap.ts.",
+      "frame": "Galactic longitude and latitude, 0.5 degree pixels smoothed to 1.5 degrees; speed along the line of sight, local standard of rest",
+      "referenceDate": null,
+      "timeBasis": "as seen from Earth",
+      "notes": "The file is not kept in the repository; data/original/open/README.md says how it is fetched. North of latitude -10.5 degrees the disk's gas reaches the same speeds and is left out. The cloud's depth is not measured: it is drawn as a sheet."
     },
     {
       "id": "mcmillan-2017",

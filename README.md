@@ -1,7 +1,7 @@
 # Galaxy Explorer: data sources
 
 Every data source served at https://galaxy.snowsignals.io, with its licence and how it is used. This list is written from the site's own
-source records each time the data changes. Data version: `phase1-a92eaeef`. The same list is on the site at
+source records each time the data changes. Data version: `phase1-ffd098fa`. The same list is on the site at
 https://galaxy.snowsignals.io/attribution, and as data in [sources.json](sources.json).
 
 ## If you hold rights in a source
@@ -29,7 +29,8 @@ The site earns nothing today: it has no advertising, no sales and no paid access
 | [Yeung et al. 2024, The SRG/eROSITA diffuse soft X-ray background. I. The local hot bubble in the western Galactic hemisphere](https://arxiv.org/abs/2410.23345) | Astronomy & Astrophysics 690, A399 (arXiv:2410.23345) | Published values, used with citation; the paper is CC BY 4.0 | Non-commercial | Temperature of the gas in the Local Bubble: Yeung et al. 2024, A&A 690, A399 (SRG/eROSITA). |
 | [Di Teodoro et al. 2018, Blowing in the Milky Way wind: neutral hydrogen clouds tracing the Galactic nuclear outflow](https://arxiv.org/abs/1802.02152) | The Astrophysical Journal 855, 33 (arXiv:1802.02152) | Published values, used with citation | Open | Wind from the galactic center: Di Teodoro et al. 2018, ApJ 855, 33; McClure-Griffiths et al. 2013. |
 | [Heywood et al. 2019, Inflation of 430-parsec bipolar radio bubbles in the Galactic Centre by an energetic event](https://arxiv.org/abs/1909.05534) | Nature 573, 235 (arXiv:1909.05534) | Published values, used with citation | Open | Radio bubbles at the galactic center: Heywood et al. 2019, Nature 573, 235 (MeerKAT). |
-| [Lockman et al. 2008, The Smith Cloud: A High-Velocity Cloud Colliding with the Milky Way](https://arxiv.org/abs/0804.4155) | The Astrophysical Journal Letters 679, L21 (arXiv:0804.4155) | Published values, used with citation | Open | The Smith Cloud: Lockman et al. 2008, ApJ 679, L21 (Green Bank Telescope). |
+| [Lockman et al. 2008, The Smith Cloud: A High-Velocity Cloud Colliding with the Milky Way](https://arxiv.org/abs/0804.4155) | The Astrophysical Journal Letters 679, L21 (arXiv:0804.4155) | Published values, used with citation | Open | The Smith Cloud's distance and fall: Lockman et al. 2008, ApJ 679, L21 (Green Bank Telescope). |
+| [HI4PI: a full-sky survey of hydrogen based on EBHIS and GASS (HI4PI Collaboration 2016), low-resolution image cube](https://zenodo.org/records/5500447) | Astronomy & Astrophysics 594, A116; the cube is doi:10.5281/zenodo.5500447 | Creative Commons Attribution 4.0 International, as the Zenodo record states. | Open | The Smith Cloud's shape: HI4PI Collaboration 2016, A&A 594, A116 (Effelsberg and Parkes radio telescopes), low-resolution cube doi:10.5281/zenodo.5500447, CC BY 4.0. Its distance: Lockman et al. 2008, ApJ 679, L21. |
 | [McMillan 2017, The mass distribution and gravitational potential of the Milky Way](https://arxiv.org/abs/1608.00971) | Monthly Notices of the Royal Astronomical Society 465, 76 (arXiv:1608.00971) | Published values, used with citation | Open | Disks of atomic and molecular hydrogen, and the mass of the stars and gas: McMillan 2017, MNRAS 465, 76. |
 | [Kalberla & Dedes 2008, Global properties of the H I distribution in the outer Milky Way](https://arxiv.org/abs/0804.4831) | Astronomy & Astrophysics 487, 951 (arXiv:0804.4831) | Published values, used with citation | Open | Thickening of the gas layer outward: Kalberla & Dedes 2008, A&A 487, 951. |
 | [Levine, Blitz & Heiles 2006, The Vertical Structure of the Outer Milky Way H I Disk](https://arxiv.org/abs/astro-ph/0601697) | The Astrophysical Journal 643, 881 (arXiv:astro-ph/0601697) | Published values, used with citation | Open | The warp of the gas disk: Levine, Blitz & Heiles 2006, ApJ 643, 881. |
@@ -134,8 +135,16 @@ The site earns nothing today: it has no advertising, no sales and no paid access
 ### Lockman et al. 2008, The Smith Cloud: A High-Velocity Cloud Colliding with the Milky Way
 
 - Id: `lockman-2008`
-- How it is used: Placed from its direction on the sky (longitude 39, latitude -13 degrees) and its distance from the Sun, 12.4 kpc. A distance measured from the Sun is not rescaled.
-- Notes: No file is held. The distance, give or take 1.3 kpc, comes from the cloud's speed and a rotation model. Drawn as a ball; its real shape is long and narrow, and its direction in space is not held.
+- How it is used: The cloud's distance from the Sun, 12.4 kpc, is used as published. A distance measured from the Sun is not rescaled.
+- Notes: No file is held. The distance, give or take 1.3 kpc, comes from the cloud's speed and a rotation model. The cloud's shape is from HI4PI.
+
+### HI4PI: a full-sky survey of hydrogen based on EBHIS and GASS (HI4PI Collaboration 2016), low-resolution image cube
+
+- Id: `hi4pi-2016`
+- How it is used: The brightness of hydrogen's 21 cm line is added up over the channels from 90 to 145 km/s, for galactic longitudes 35.5 to 50 and latitudes -25 to -10.5 degrees. Pixels under 8 percent of the brightest are left out. Every pixel is set at 12.4 kpc from the Sun. tools/buildSmithCloud.ts does this and writes src/core/smithCloudMap.ts.
+- Notes: The file is not kept in the repository; data/original/open/README.md says how it is fetched. North of latitude -10.5 degrees the disk's gas reaches the same speeds and is left out. The cloud's depth is not measured: it is drawn as a sheet.
+- Fetched: 2026-12-31
+- SHA-256 of the original file: `61ade44866d9e7fe75ea0de9e1d3574caa586e1cad572c10a884876a95933ebd`
 
 ### McMillan 2017, The mass distribution and gravitational potential of the Milky Way
 
