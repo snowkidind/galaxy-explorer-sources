@@ -1,7 +1,7 @@
 # Galaxy Explorer: data sources
 
 Every data source served at https://galaxy.snowsignals.io, with its licence and how it is used. This list is written from the site's own
-source records each time the data changes. Data version: `phase1-e0dde012`. The same list is on the site at
+source records each time the data changes. Data version: `phase1-b328f878`. The same list is on the site at
 https://galaxy.snowsignals.io/attribution, and as data in [sources.json](sources.json).
 
 ## If you hold rights in a source
@@ -20,8 +20,10 @@ The site earns nothing today: it has no advertising, no sales and no paid access
 | Source | Version | Licence or terms | Layer | Credit |
 |---|---|---|---|---|
 | [Reid et al. 2019, Trigonometric Parallaxes of High-mass Star-forming Regions: Our View of the Milky Way](https://arxiv.org/abs/1910.03357) | The Astrophysical Journal 885, 131 (arXiv:1910.03357) | Published values, used with citation | Open | Spiral arm shapes, the Sun's distance from the center and the galaxy's rotation speed: Reid et al. 2019, ApJ 885, 131. |
-| [Bland-Hawthorn & Gerhard 2016, The Galaxy in Context: Structural, Kinematic, and Integrated Properties](https://arxiv.org/abs/1602.07702) | Annual Review of Astronomy and Astrophysics 54, 529 (arXiv:1602.07702) | Published values, used with citation | Open | Disk scale lengths and scale heights, thick disk share, stellar halo share, and the length and angle of the bar's axis: Bland-Hawthorn & Gerhard 2016, ARA&A 54, 529. |
-| [Freudenreich 1998, A COBE Model of the Galactic Bar and Disk](https://arxiv.org/abs/astro-ph/9707340) | The Astrophysical Journal 492, 495 (arXiv:astro-ph/9707340) | Published values, used with citation | Open | Shape of the central bar and the hole in the disk around it: Freudenreich 1998, ApJ 492, 495 (fitted to COBE/DIRBE maps). |
+| [Bland-Hawthorn & Gerhard 2016, The Galaxy in Context: Structural, Kinematic, and Integrated Properties](https://arxiv.org/abs/1602.07702) | Annual Review of Astronomy and Astrophysics 54, 529 (arXiv:1602.07702) | Published values, used with citation | Open | Disk scale lengths and scale heights, thick disk share, stellar halo share, and the length of the bar's axis: Bland-Hawthorn & Gerhard 2016, ARA&A 54, 529. |
+| [Freudenreich 1998, A COBE Model of the Galactic Bar and Disk](https://arxiv.org/abs/astro-ph/9707340) | The Astrophysical Journal 492, 495 (arXiv:astro-ph/9707340) | Published values, used with citation | Open | The hole in the disk around the central bar: Freudenreich 1998, ApJ 492, 495 (fitted to COBE/DIRBE maps). |
+| [Sormani, Gerhard, Portail, Vasiliev & Clarke 2022, The stellar mass distribution of the Milky Way's bar: an analytic model](https://arxiv.org/abs/2204.13114) | Monthly Notices of the Royal Astronomical Society Letters 514, L1 (arXiv:2204.13114) | Published values, used with citation | Non-commercial | Shape of the central bar: Sormani, Gerhard, Portail, Vasiliev & Clarke 2022, MNRAS Letters 514, L1 (a formula fitted to the model of Portail et al. 2017). |
+| [Hunt & Vasiliev 2025, Milky Way dynamics in light of Gaia](https://arxiv.org/abs/2501.04075) | New Astronomy Reviews (arXiv:2501.04075) | CC BY 4.0 (arXiv version) | Non-commercial | Angle of the central bar: Hunt & Vasiliev 2025, Milky Way dynamics in light of Gaia, arXiv:2501.04075, CC BY 4.0. |
 | [Deason, Belokurov & Evans 2011, The Milky Way stellar halo out to 40 kpc](https://arxiv.org/abs/1104.3220) | Monthly Notices of the Royal Astronomical Society 416, 2903 (arXiv:1104.3220) | Published values, used with citation | Open | Shape of the stellar halo: Deason, Belokurov & Evans 2011, MNRAS 416, 2903. |
 | [Su, Slatyer & Finkbeiner 2010, Giant Gamma-ray Bubbles from Fermi-LAT: Active Galactic Nucleus Activity or Bipolar Galactic Wind?](https://arxiv.org/abs/1005.5480) | The Astrophysical Journal 724, 1044 (arXiv:1005.5480) | Published values, used with citation | Open | Edge of the Fermi bubbles on the sky: Su, Slatyer & Finkbeiner 2010, ApJ 724, 1044, Table 1 (Fermi Gamma-ray Space Telescope). |
 | [Predehl et al. 2020, Detection of large-scale X-ray bubbles in the Milky Way halo](https://arxiv.org/abs/2012.05840) | Nature 588, 227 (arXiv:2012.05840) | Published values, used with citation | Open | Shape of the eROSITA bubbles: Predehl et al. 2020, Nature 588, 227. |
@@ -83,14 +85,26 @@ The site earns nothing today: it has no advertising, no sales and no paid access
 ### Bland-Hawthorn & Gerhard 2016, The Galaxy in Context: Structural, Kinematic, and Integrated Properties
 
 - Id: `bhg-2016`
-- How it is used: Thin disk scale length 2.6 kpc and scale height 300 pc, thick disk scale height 900 pc, bar half-length 5.0 kpc and bar angle 27 degrees, converted to light years. The disk is drawn from these as two exponential layers; the bar as its long axis.
+- How it is used: Thin disk scale length 2.6 kpc and scale height 300 pc, thick disk scale height 900 pc, and bar half-length 5.0 kpc, converted to light years. The disk is drawn from these as two exponential layers; the bar as its long axis.
 - Notes: No file is held. The values were read from the paper (plans/Notes/disk-halo-bulge-parameters.md).
 
 ### Freudenreich 1998, A COBE Model of the Galactic Bar and Disk
 
 - Id: `freudenreich-1998`
-- How it is used: His Model S (equations 3, 8, 9, 13 and 14, Table 2): a bar at 13.79 degrees to the Sun-center line, falling as sech squared, and a hole in the disk. Lengths are rescaled from his Sun-center distance of 8.5 kpc to ours of 8.15. Ours: reading the cutoff in equation 14 as a fall with distance from the center in kiloparsecs, where the paper prints the bar's own unitless radius; cutting the hole from the thick disk and the spiral arms as well; and the bar's share of the made-up stars, taken from his ratio of 0.33 between the light of the bar and the disk as if every star gave equal light.
-- Notes: No file is held. Read as the arXiv version; the journal version has not been compared. Later star counts put the bar at about 27 degrees, which is the angle of the bar-axis line. The disk's own scale length and height are not taken from this paper.
+- How it is used: The hole of his Model S (equation 3, Table 2): its radius, power and axis ratio, rescaled from his Sun-center distance of 8.5 kpc to ours of 8.15. Ours: turning it from his bar angle of 13.79 degrees to the angle the bar is drawn at; pairing it with a bar from another fit; and cutting it from the thick disk and the spiral arms as well.
+- Notes: No file is held. Read as the arXiv version; the journal version has not been compared. The disk's own scale length and height are not taken from this paper.
+
+### Sormani, Gerhard, Portail, Vasiliev & Clarke 2022, The stellar mass distribution of the Milky Way's bar: an analytic model
+
+- Id: `sormani-2022`
+- How it is used: Equations 2 to 8 and Table 1: three parts, a boxy middle whose sides rise in an X, a second part round it and a long flat bar, added together. Lengths as printed, in kiloparsecs, not rescaled: the paper does not state its Sun-center distance. Ours: the angle it is set at (Hunt & Vasiliev 2025); leaving each part out where it has fallen below 4 parts in 100,000 of the center; using the hole of Freudenreich 1998 for the disk in place of the paper's own disk; and the bar's share of the simulated stars and of the glow, from the paper's masses of the bar (1.83 x 10^10 Suns) and of its disk (3.19 x 10^10), as if every star weighed the same and gave the same light.
+- Notes: No file is held. Read as the arXiv version in two web renderings that agree; the journal version has not been compared. The formulas as coded give the paper's three masses to within 1 percent. ESA input is indirect: the model this fits (Portail et al. 2017) was fitted to star counts that include the long bar of Wegg, Gerhard & Portail 2015, whose disk model was calibrated with Hipparcos. If the non-commercial layer is switched off, the bar goes back to a fit with no ESA input (plans/Notes/bar-bulge-shape.md).
+
+### Hunt & Vasiliev 2025, Milky Way dynamics in light of Gaia
+
+- Id: `hunt-vasiliev-2025`
+- How it is used: Section 4.3.1 gives the bar's angle to the Sun-center line as about 25 degrees, give or take 5, from measurements that range from about 20 to 30. The bar's axis line and its shape are both set at 25 degrees.
+- Notes: No file is held. A review: the value sums up studies most of which use Gaia data, which is ESA's.
 
 ### Deason, Belokurov & Evans 2011, The Milky Way stellar halo out to 40 kpc
 
