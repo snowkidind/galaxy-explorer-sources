@@ -1,6 +1,6 @@
 {
   "site": "https://galaxy.snowsignals.io",
-  "dataVersion": "phase1-ffd098fa",
+  "dataVersion": "phase1-e0dde012",
   "sources": [
     {
       "id": "reid-2019",
@@ -75,22 +75,22 @@
       "notes": "No file is held. The fit uses stars between about 10 and 45 kpc from the center. Other studies give other slopes and breaks."
     },
     {
-      "id": "miller-bregman-2016",
-      "name": "Miller & Bregman 2016, The Interaction of the Fermi Bubbles with the Milky Way's Hot Gas Halo",
-      "version": "The Astrophysical Journal 829, 9 (arXiv:1607.04906)",
-      "url": "https://arxiv.org/abs/1607.04906",
+      "id": "su-2010",
+      "name": "Su, Slatyer & Finkbeiner 2010, Giant Gamma-ray Bubbles from Fermi-LAT: Active Galactic Nucleus Activity or Bipolar Galactic Wind?",
+      "version": "The Astrophysical Journal 724, 1044 (arXiv:1005.5480)",
+      "url": "https://arxiv.org/abs/1005.5480",
       "downloadDate": null,
       "fingerprint": null,
       "license": "Published values, used with citation",
-      "creditLine": "Shape of the Fermi bubbles: Miller & Bregman 2016, ApJ 829, 9. Discovered by Su, Slatyer & Finkbeiner 2010 with the Fermi Gamma-ray Space Telescope.",
+      "creditLine": "Edge of the Fermi bubbles on the sky: Su, Slatyer & Finkbeiner 2010, ApJ 724, 1044, Table 1 (Fermi Gamma-ray Space Telescope).",
       "layer": "open",
       "esaInput": "none",
       "builtFrom": [],
-      "conversion": "One ellipsoid above and one below the center: 5 kpc tall from its middle and 3 kpc wide in their frame, leaning 5 degrees toward negative longitude. Lengths are rescaled from their Sun-center distance of 8.5 kpc to ours of 8.15.",
-      "frame": "Galactocentric; kiloparsecs",
+      "conversion": "The paper's Table 1 lists the edge of each bubble as galactic longitude and latitude. Each edge point is set where its line of sight meets the upright plane through the galactic center that faces the Sun. At each latitude the bubble is drawn round, as deep as it is wide there; the depth is ours.",
+      "frame": "Galactic longitude and latitude, as seen from the Sun",
       "referenceDate": null,
       "timeBasis": "not applicable",
-      "notes": "No file is held. The outline on the sky is observed in gamma rays; the depth is the model's. Published heights run from about 8 to 10 kpc."
+      "notes": "No file is held. The edge on the sky is observed in gamma rays, traced by the authors from their map. The distance and depth are not observed."
     },
     {
       "id": "predehl-2020",
@@ -190,11 +190,11 @@
       "downloadDate": null,
       "fingerprint": null,
       "license": "Published values, used with citation",
-      "creditLine": "The Smith Cloud's distance and fall: Lockman et al. 2008, ApJ 679, L21 (Green Bank Telescope).",
+      "creditLine": "The Smith Cloud's distance and motion: Lockman et al. 2008, ApJ 679, L21 (Green Bank Telescope).",
       "layer": "open",
       "esaInput": "none",
       "builtFrom": [],
-      "conversion": "The cloud's distance from the Sun, 12.4 kpc, is used as published. A distance measured from the Sun is not rescaled.",
+      "conversion": "The cloud's distance from the Sun, 12.4 kpc, is used as published; a distance measured from the Sun is not rescaled. The velocities of its tip and tail (Table 2: outward from the center, with the galaxy's rotation, and northward) are drawn as arrows ten million years long, straight, at the cloud's place in our frame.",
       "frame": "Galactocentric; kiloparsecs",
       "referenceDate": null,
       "timeBasis": "not applicable",
@@ -208,17 +208,55 @@
       "downloadDate": "2026-12-31",
       "fingerprint": "61ade44866d9e7fe75ea0de9e1d3574caa586e1cad572c10a884876a95933ebd",
       "license": "Creative Commons Attribution 4.0 International, as the Zenodo record states.",
-      "creditLine": "The Smith Cloud's shape: HI4PI Collaboration 2016, A&A 594, A116 (Effelsberg and Parkes radio telescopes), low-resolution cube doi:10.5281/zenodo.5500447, CC BY 4.0. Its distance: Lockman et al. 2008, ApJ 679, L21.",
+      "creditLine": "Shapes of the Smith Cloud, Complex C and Complex A: HI4PI Collaboration 2016, A&A 594, A116 (Effelsberg and Parkes radio telescopes), low-resolution cube doi:10.5281/zenodo.5500447, CC BY 4.0. Distances and motion: Lockman et al. 2008, ApJ 679, L21; Thom et al. 2008, ApJ 684, 364; van Woerden et al. 1999, Nature 400, 138.",
       "layer": "open",
       "esaInput": "none",
       "builtFrom": [
-        "lockman-2008"
+        "lockman-2008",
+        "thom-2008",
+        "van-woerden-1999"
       ],
-      "conversion": "The brightness of hydrogen's 21 cm line is added up over the channels from 90 to 145 km/s, for galactic longitudes 35.5 to 50 and latitudes -25 to -10.5 degrees. Pixels under 8 percent of the brightest are left out. Every pixel is set at 12.4 kpc from the Sun. tools/buildSmithCloud.ts does this and writes src/core/smithCloudMap.ts.",
+      "conversion": "For each cloud the brightness of hydrogen's 21 cm line is added up over the cloud's speeds, inside a box on the sky: the Smith Cloud, 90 to 145 km/s, longitudes 35.5 to 50, latitudes -25 to -10.5 degrees; Complex C, -220 to -95 km/s, longitudes 64 to 140, latitudes 36 to 62; Complex A, -220 to -110 km/s, longitudes 130 to 160, latitudes 24 to 45.5. Pixels under 8 percent of a cloud's brightest are left out. Each cloud is set at one distance from the Sun (12.4, 10 and 7 kpc) and given a depth that is ours: at its brightest as deep as it is wide (1, 1.4 and 0.3 kpc), and thinner elsewhere in step with its brightness. tools/buildCloudMaps.ts cuts the maps and writes src/core/cloudMaps.ts.",
       "frame": "Galactic longitude and latitude, 0.5 degree pixels smoothed to 1.5 degrees; speed along the line of sight, local standard of rest",
       "referenceDate": null,
       "timeBasis": "as seen from Earth",
-      "notes": "The file is not kept in the repository; data/original/open/README.md says how it is fetched. North of latitude -10.5 degrees the disk's gas reaches the same speeds and is left out. The cloud's depth is not measured: it is drawn as a sheet."
+      "notes": "The file is not kept in the repository; data/original/open/README.md says how it is fetched. Each box stops where the disk's own gas reaches the cloud's speeds, so Complex C's southern part is not drawn. The clouds' depth is not measured."
+    },
+    {
+      "id": "thom-2008",
+      "name": "Thom et al. 2008, An Absorption Distance to the High-Velocity Cloud Complex C",
+      "version": "The Astrophysical Journal 684, 364 (arXiv:0712.0612)",
+      "url": "https://arxiv.org/abs/0712.0612",
+      "downloadDate": null,
+      "fingerprint": null,
+      "license": "Published values, used with citation",
+      "creditLine": "Distance of Complex C: Thom et al. 2008, ApJ 684, 364.",
+      "layer": "open",
+      "esaInput": "none",
+      "builtFrom": [],
+      "conversion": "The cloud's distance from the Sun, 10 kpc, is used as published for the whole cloud.",
+      "frame": "Distance from the Sun; kiloparsecs",
+      "referenceDate": null,
+      "timeBasis": "not applicable",
+      "notes": "No file is held. The distance, give or take 2.5 kpc, comes from absorption by the cloud in the light of stars of known distance."
+    },
+    {
+      "id": "van-woerden-1999",
+      "name": "van Woerden et al. 1999, A confirmed location in the Galactic halo for the high-velocity cloud 'chain A'",
+      "version": "Nature 400, 138",
+      "url": "https://ui.adsabs.harvard.edu/abs/1999Natur.400..138V",
+      "downloadDate": null,
+      "fingerprint": null,
+      "license": "Published values, used with citation",
+      "creditLine": "Distance of Complex A: van Woerden et al. 1999, Nature 400, 138.",
+      "layer": "open",
+      "esaInput": "none",
+      "builtFrom": [],
+      "conversion": "The paper brackets the cloud between 4 and 10 kpc from the Sun. It is set at 7 kpc, the middle of the bracket, which is ours.",
+      "frame": "Distance from the Sun; kiloparsecs",
+      "referenceDate": null,
+      "timeBasis": "not applicable",
+      "notes": "No file is held. The bracket is as quoted by Westmeier 2018 (MNRAS 474, 289); the paper itself was not read."
     },
     {
       "id": "mcmillan-2017",

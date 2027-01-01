@@ -1,7 +1,7 @@
 # Galaxy Explorer: data sources
 
 Every data source served at https://galaxy.snowsignals.io, with its licence and how it is used. This list is written from the site's own
-source records each time the data changes. Data version: `phase1-ffd098fa`. The same list is on the site at
+source records each time the data changes. Data version: `phase1-e0dde012`. The same list is on the site at
 https://galaxy.snowsignals.io/attribution, and as data in [sources.json](sources.json).
 
 ## If you hold rights in a source
@@ -23,14 +23,16 @@ The site earns nothing today: it has no advertising, no sales and no paid access
 | [Bland-Hawthorn & Gerhard 2016, The Galaxy in Context: Structural, Kinematic, and Integrated Properties](https://arxiv.org/abs/1602.07702) | Annual Review of Astronomy and Astrophysics 54, 529 (arXiv:1602.07702) | Published values, used with citation | Open | Disk scale lengths and scale heights, thick disk share, stellar halo share, and the length and angle of the bar's axis: Bland-Hawthorn & Gerhard 2016, ARA&A 54, 529. |
 | [Freudenreich 1998, A COBE Model of the Galactic Bar and Disk](https://arxiv.org/abs/astro-ph/9707340) | The Astrophysical Journal 492, 495 (arXiv:astro-ph/9707340) | Published values, used with citation | Open | Shape of the central bar and the hole in the disk around it: Freudenreich 1998, ApJ 492, 495 (fitted to COBE/DIRBE maps). |
 | [Deason, Belokurov & Evans 2011, The Milky Way stellar halo out to 40 kpc](https://arxiv.org/abs/1104.3220) | Monthly Notices of the Royal Astronomical Society 416, 2903 (arXiv:1104.3220) | Published values, used with citation | Open | Shape of the stellar halo: Deason, Belokurov & Evans 2011, MNRAS 416, 2903. |
-| [Miller & Bregman 2016, The Interaction of the Fermi Bubbles with the Milky Way's Hot Gas Halo](https://arxiv.org/abs/1607.04906) | The Astrophysical Journal 829, 9 (arXiv:1607.04906) | Published values, used with citation | Open | Shape of the Fermi bubbles: Miller & Bregman 2016, ApJ 829, 9. Discovered by Su, Slatyer & Finkbeiner 2010 with the Fermi Gamma-ray Space Telescope. |
+| [Su, Slatyer & Finkbeiner 2010, Giant Gamma-ray Bubbles from Fermi-LAT: Active Galactic Nucleus Activity or Bipolar Galactic Wind?](https://arxiv.org/abs/1005.5480) | The Astrophysical Journal 724, 1044 (arXiv:1005.5480) | Published values, used with citation | Open | Edge of the Fermi bubbles on the sky: Su, Slatyer & Finkbeiner 2010, ApJ 724, 1044, Table 1 (Fermi Gamma-ray Space Telescope). |
 | [Predehl et al. 2020, Detection of large-scale X-ray bubbles in the Milky Way halo](https://arxiv.org/abs/2012.05840) | Nature 588, 227 (arXiv:2012.05840) | Published values, used with citation | Open | Shape of the eROSITA bubbles: Predehl et al. 2020, Nature 588, 227. |
 | [Eilers, Hogg, Rix & Ness 2019, The Circular Velocity Curve of the Milky Way from 5 to 25 kpc](https://arxiv.org/abs/1810.09466) | The Astrophysical Journal 871, 120 (arXiv:1810.09466) | Published values, used with citation | Open | Speed of rotation of the disk: Eilers, Hogg, Rix & Ness 2019, ApJ 871, 120. |
 | [Yeung et al. 2024, The SRG/eROSITA diffuse soft X-ray background. I. The local hot bubble in the western Galactic hemisphere](https://arxiv.org/abs/2410.23345) | Astronomy & Astrophysics 690, A399 (arXiv:2410.23345) | Published values, used with citation; the paper is CC BY 4.0 | Non-commercial | Temperature of the gas in the Local Bubble: Yeung et al. 2024, A&A 690, A399 (SRG/eROSITA). |
 | [Di Teodoro et al. 2018, Blowing in the Milky Way wind: neutral hydrogen clouds tracing the Galactic nuclear outflow](https://arxiv.org/abs/1802.02152) | The Astrophysical Journal 855, 33 (arXiv:1802.02152) | Published values, used with citation | Open | Wind from the galactic center: Di Teodoro et al. 2018, ApJ 855, 33; McClure-Griffiths et al. 2013. |
 | [Heywood et al. 2019, Inflation of 430-parsec bipolar radio bubbles in the Galactic Centre by an energetic event](https://arxiv.org/abs/1909.05534) | Nature 573, 235 (arXiv:1909.05534) | Published values, used with citation | Open | Radio bubbles at the galactic center: Heywood et al. 2019, Nature 573, 235 (MeerKAT). |
-| [Lockman et al. 2008, The Smith Cloud: A High-Velocity Cloud Colliding with the Milky Way](https://arxiv.org/abs/0804.4155) | The Astrophysical Journal Letters 679, L21 (arXiv:0804.4155) | Published values, used with citation | Open | The Smith Cloud's distance and fall: Lockman et al. 2008, ApJ 679, L21 (Green Bank Telescope). |
-| [HI4PI: a full-sky survey of hydrogen based on EBHIS and GASS (HI4PI Collaboration 2016), low-resolution image cube](https://zenodo.org/records/5500447) | Astronomy & Astrophysics 594, A116; the cube is doi:10.5281/zenodo.5500447 | Creative Commons Attribution 4.0 International, as the Zenodo record states. | Open | The Smith Cloud's shape: HI4PI Collaboration 2016, A&A 594, A116 (Effelsberg and Parkes radio telescopes), low-resolution cube doi:10.5281/zenodo.5500447, CC BY 4.0. Its distance: Lockman et al. 2008, ApJ 679, L21. |
+| [Lockman et al. 2008, The Smith Cloud: A High-Velocity Cloud Colliding with the Milky Way](https://arxiv.org/abs/0804.4155) | The Astrophysical Journal Letters 679, L21 (arXiv:0804.4155) | Published values, used with citation | Open | The Smith Cloud's distance and motion: Lockman et al. 2008, ApJ 679, L21 (Green Bank Telescope). |
+| [HI4PI: a full-sky survey of hydrogen based on EBHIS and GASS (HI4PI Collaboration 2016), low-resolution image cube](https://zenodo.org/records/5500447) | Astronomy & Astrophysics 594, A116; the cube is doi:10.5281/zenodo.5500447 | Creative Commons Attribution 4.0 International, as the Zenodo record states. | Open | Shapes of the Smith Cloud, Complex C and Complex A: HI4PI Collaboration 2016, A&A 594, A116 (Effelsberg and Parkes radio telescopes), low-resolution cube doi:10.5281/zenodo.5500447, CC BY 4.0. Distances and motion: Lockman et al. 2008, ApJ 679, L21; Thom et al. 2008, ApJ 684, 364; van Woerden et al. 1999, Nature 400, 138. |
+| [Thom et al. 2008, An Absorption Distance to the High-Velocity Cloud Complex C](https://arxiv.org/abs/0712.0612) | The Astrophysical Journal 684, 364 (arXiv:0712.0612) | Published values, used with citation | Open | Distance of Complex C: Thom et al. 2008, ApJ 684, 364. |
+| [van Woerden et al. 1999, A confirmed location in the Galactic halo for the high-velocity cloud 'chain A'](https://ui.adsabs.harvard.edu/abs/1999Natur.400..138V) | Nature 400, 138 | Published values, used with citation | Open | Distance of Complex A: van Woerden et al. 1999, Nature 400, 138. |
 | [McMillan 2017, The mass distribution and gravitational potential of the Milky Way](https://arxiv.org/abs/1608.00971) | Monthly Notices of the Royal Astronomical Society 465, 76 (arXiv:1608.00971) | Published values, used with citation | Open | Disks of atomic and molecular hydrogen, and the mass of the stars and gas: McMillan 2017, MNRAS 465, 76. |
 | [Kalberla & Dedes 2008, Global properties of the H I distribution in the outer Milky Way](https://arxiv.org/abs/0804.4831) | Astronomy & Astrophysics 487, 951 (arXiv:0804.4831) | Published values, used with citation | Open | Thickening of the gas layer outward: Kalberla & Dedes 2008, A&A 487, 951. |
 | [Levine, Blitz & Heiles 2006, The Vertical Structure of the Outer Milky Way H I Disk](https://arxiv.org/abs/astro-ph/0601697) | The Astrophysical Journal 643, 881 (arXiv:astro-ph/0601697) | Published values, used with citation | Open | The warp of the gas disk: Levine, Blitz & Heiles 2006, ApJ 643, 881. |
@@ -96,11 +98,11 @@ The site earns nothing today: it has no advertising, no sales and no paid access
 - How it is used: Their broken power law: density falls as flattened radius to the -2.3 inside 27 kpc and to the -4.6 beyond, with the halo 0.59 times as tall as wide. Used only to place made-up stars.
 - Notes: No file is held. The fit uses stars between about 10 and 45 kpc from the center. Other studies give other slopes and breaks.
 
-### Miller & Bregman 2016, The Interaction of the Fermi Bubbles with the Milky Way's Hot Gas Halo
+### Su, Slatyer & Finkbeiner 2010, Giant Gamma-ray Bubbles from Fermi-LAT: Active Galactic Nucleus Activity or Bipolar Galactic Wind?
 
-- Id: `miller-bregman-2016`
-- How it is used: One ellipsoid above and one below the center: 5 kpc tall from its middle and 3 kpc wide in their frame, leaning 5 degrees toward negative longitude. Lengths are rescaled from their Sun-center distance of 8.5 kpc to ours of 8.15.
-- Notes: No file is held. The outline on the sky is observed in gamma rays; the depth is the model's. Published heights run from about 8 to 10 kpc.
+- Id: `su-2010`
+- How it is used: The paper's Table 1 lists the edge of each bubble as galactic longitude and latitude. Each edge point is set where its line of sight meets the upright plane through the galactic center that faces the Sun. At each latitude the bubble is drawn round, as deep as it is wide there; the depth is ours.
+- Notes: No file is held. The edge on the sky is observed in gamma rays, traced by the authors from their map. The distance and depth are not observed.
 
 ### Predehl et al. 2020, Detection of large-scale X-ray bubbles in the Milky Way halo
 
@@ -135,16 +137,28 @@ The site earns nothing today: it has no advertising, no sales and no paid access
 ### Lockman et al. 2008, The Smith Cloud: A High-Velocity Cloud Colliding with the Milky Way
 
 - Id: `lockman-2008`
-- How it is used: The cloud's distance from the Sun, 12.4 kpc, is used as published. A distance measured from the Sun is not rescaled.
+- How it is used: The cloud's distance from the Sun, 12.4 kpc, is used as published; a distance measured from the Sun is not rescaled. The velocities of its tip and tail (Table 2: outward from the center, with the galaxy's rotation, and northward) are drawn as arrows ten million years long, straight, at the cloud's place in our frame.
 - Notes: No file is held. The distance, give or take 1.3 kpc, comes from the cloud's speed and a rotation model. The cloud's shape is from HI4PI.
 
 ### HI4PI: a full-sky survey of hydrogen based on EBHIS and GASS (HI4PI Collaboration 2016), low-resolution image cube
 
 - Id: `hi4pi-2016`
-- How it is used: The brightness of hydrogen's 21 cm line is added up over the channels from 90 to 145 km/s, for galactic longitudes 35.5 to 50 and latitudes -25 to -10.5 degrees. Pixels under 8 percent of the brightest are left out. Every pixel is set at 12.4 kpc from the Sun. tools/buildSmithCloud.ts does this and writes src/core/smithCloudMap.ts.
-- Notes: The file is not kept in the repository; data/original/open/README.md says how it is fetched. North of latitude -10.5 degrees the disk's gas reaches the same speeds and is left out. The cloud's depth is not measured: it is drawn as a sheet.
+- How it is used: For each cloud the brightness of hydrogen's 21 cm line is added up over the cloud's speeds, inside a box on the sky: the Smith Cloud, 90 to 145 km/s, longitudes 35.5 to 50, latitudes -25 to -10.5 degrees; Complex C, -220 to -95 km/s, longitudes 64 to 140, latitudes 36 to 62; Complex A, -220 to -110 km/s, longitudes 130 to 160, latitudes 24 to 45.5. Pixels under 8 percent of a cloud's brightest are left out. Each cloud is set at one distance from the Sun (12.4, 10 and 7 kpc) and given a depth that is ours: at its brightest as deep as it is wide (1, 1.4 and 0.3 kpc), and thinner elsewhere in step with its brightness. tools/buildCloudMaps.ts cuts the maps and writes src/core/cloudMaps.ts.
+- Notes: The file is not kept in the repository; data/original/open/README.md says how it is fetched. Each box stops where the disk's own gas reaches the cloud's speeds, so Complex C's southern part is not drawn. The clouds' depth is not measured.
 - Fetched: 2026-12-31
 - SHA-256 of the original file: `61ade44866d9e7fe75ea0de9e1d3574caa586e1cad572c10a884876a95933ebd`
+
+### Thom et al. 2008, An Absorption Distance to the High-Velocity Cloud Complex C
+
+- Id: `thom-2008`
+- How it is used: The cloud's distance from the Sun, 10 kpc, is used as published for the whole cloud.
+- Notes: No file is held. The distance, give or take 2.5 kpc, comes from absorption by the cloud in the light of stars of known distance.
+
+### van Woerden et al. 1999, A confirmed location in the Galactic halo for the high-velocity cloud 'chain A'
+
+- Id: `van-woerden-1999`
+- How it is used: The paper brackets the cloud between 4 and 10 kpc from the Sun. It is set at 7 kpc, the middle of the bracket, which is ours.
+- Notes: No file is held. The bracket is as quoted by Westmeier 2018 (MNRAS 474, 289); the paper itself was not read.
 
 ### McMillan 2017, The mass distribution and gravitational potential of the Milky Way
 
